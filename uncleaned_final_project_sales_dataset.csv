@@ -1,0 +1,700 @@
+InvoiceNo,StockCode,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,Discount,PaymentMethod,ShippingCost,Description,Category,SalesChannel,ReturnStatus,ShipmentProvider,WarehouseLocation,OrderPriority
+100005,SKU_1312,45,12-01-2022 19:00,89.78,88722,Norway,0.16,Credit Card,26.38,Notebook,Electronics,Online,Not Returned,UPS,Paris,Low
+100015,SKU_1084,2,05-11-2021 16:00,38.49,73709,Germany,0.18,paypall,19.34,USB Cable,Stationery,In-store,Not Returned,UPS,Amsterdam,Low
+100037,SKU_1678,42,05-06-2021 09:00,28.38,55846,Netherlands,0.15,paypall,23.83,Notebook,Electronics,In-store,Not Returned,Royal Mail,Paris,Low
+100056,SKU_1860,3,01-07-2023 17:00,27.32,20877,Italy,0.19,paypall,16.49,Wall Clock,Stationery,Online,Not Returned,DHL,London,Low
+100059,SKU_1058,24,21-10-2024 14:00,17.62,18268,Italy,0.16,Bank Transfer,23.42,Desk Lamp,Apparel,In-store,Not Returned,Royal Mail,Amsterdam,Medium
+100064,SKU_1976,46,30-12-2021 21:00,33.47,30998,Belgium,0.39,paypall,12.77,USB Cable,Stationery,In-store,Not Returned,UPS,Paris,Low
+100068,SKU_1502,31,24-11-2022 21:00,86.24,71947,Norway,0.35,paypall,28.86,Blue Pen,Accessories,Online,Not Returned,UPS,London,High
+100126,SKU_1093,5,27-02-2020 19:00,31.98,18132,United Kingdom,0.27,Bank Transfer,21.83,Wireless Mouse,Electronics,In-store,Not Returned,DHL,Paris,Medium
+100157,SKU_1580,17,01-07-2025 15:00,84.9,72935,Sweden,0.01,Bank Transfer,7.4,T-shirt,Stationery,Online,Not Returned,UPS,London,High
+100159,SKU_1776,25,04-07-2020 02:00,57.25,13854,Australia,0.23,Credit Card,26.29,Desk Lamp,Electronics,Online,Not Returned,DHL,London,Medium
+100181,SKU_1911,33,12-08-2025 10:00,71.77,58377,Spain,0.14,Bank Transfer,11.67,Office Chair,Furniture,Online,Not Returned,UPS,Paris,Low
+100184,SKU_1662,30,04-02-2023 09:00,61.8,78675,Portugal,0.39,Bank Transfer,22.01,T-shirt,Accessories,In-store,Not Returned,Royal Mail,Amsterdam,Low
+100188,SKU_1844,13,10-03-2025 06:00,13.56,94505,Spain,0.02,Bank Transfer,17.32,T-shirt,Apparel,Online,Not Returned,FedEx,Berlin,High
+100189,SKU_1702,38,12-11-2022 12:00,75.49,23470,Italy,0.36,paypall,11.94,Blue Pen,Accessories,Online,Not Returned,DHL,London,Medium
+100203,SKU_1398,26,11-05-2024 18:00,66.45,19504,Australia,0.2,paypall,12.58,Office Chair,Stationery,In-store,Not Returned,DHL,Amsterdam,Low
+100209,SKU_1029,2,03-07-2021 00:00,79.73,14548,Spain,0.37,Bank Transfer,12.97,Backpack,Apparel,Online,Not Returned,FedEx,London,Medium
+100215,SKU_1951,11,05-12-2020 04:00,41.59,65952,Australia,0.26,paypall,26.08,Backpack,Electronics,In-store,Not Returned,Royal Mail,Rome,Low
+100229,SKU_1469,24,06-06-2025 10:00,15.41,24421,Belgium,0.4,paypall,22.84,Headphones,Electronics,In-store,Not Returned,DHL,Rome,High
+100290,SKU_1850,-21,12-01-2024 22:00,13.23,,Spain,0.32,Bank Transfer,,USB Cable,Accessories,In-store,Returned,DHL,,Medium
+100294,SKU_1767,39,16-03-2021 15:00,13.57,29274,Italy,0,Credit Card,11.2,White Mug,Furniture,In-store,Returned,DHL,Berlin,Low
+100318,SKU_1054,38,26-10-2023 01:00,55.77,23728,France,0.34,Bank Transfer,15.22,USB Cable,Stationery,In-store,Not Returned,DHL,Berlin,Low
+100357,SKU_1798,1,23-12-2024 04:00,43.41,10678,France,0.16,Credit Card,16.91,Backpack,Furniture,Online,Returned,Royal Mail,London,High
+100363,SKU_1962,-36,26-12-2020 08:00,47.94,,Italy,0.09,Credit Card,,Desk Lamp,Apparel,Online,Not Returned,FedEx,,Medium
+100390,SKU_1936,-13,01-11-2020 20:00,-95.71,,Norway,1.266394863,paypall,,T-shirt,Stationery,In-store,Not Returned,Royal Mail,,High
+100404,SKU_1467,27,08-02-2020 07:00,27.57,22922,Spain,0.19,Bank Transfer,9.82,White Mug,Accessories,Online,Returned,Royal Mail,Paris,Low
+100415,SKU_1912,1,17-10-2022 13:00,22.7,47573,United Kingdom,0.09,Credit Card,26.13,T-shirt,Accessories,In-store,Not Returned,UPS,Amsterdam,Medium
+100434,SKU_1100,34,29-07-2024 03:00,74.21,60774,France,0.34,Bank Transfer,26.81,Wireless Mouse,Accessories,In-store,Not Returned,UPS,Berlin,Medium
+100443,SKU_1328,45,02-07-2025 04:00,51.82,67793,France,0.38,Credit Card,20.71,Wall Clock,Accessories,Online,Not Returned,UPS,Paris,High
+100503,SKU_1224,38,28-12-2024 08:00,63.58,,Spain,0.48,paypall,28.84,Headphones,Furniture,In-store,Not Returned,UPS,,Low
+100515,SKU_1704,44,21-11-2020 15:00,64.06,12440,Norway,0.01,paypall,21.99,T-shirt,Electronics,Online,Not Returned,FedEx,Berlin,Medium
+100537,SKU_1438,18,07-05-2024 20:00,99.69,48614,Germany,0.37,paypall,18.37,Blue Pen,Apparel,Online,Not Returned,Royal Mail,Rome,Low
+100559,SKU_1113,49,04-06-2021 21:00,94.54,42272,United Kingdom,0.11,Credit Card,17.4,T-shirt,Electronics,In-store,Not Returned,UPS,Berlin,Low
+100570,SKU_1474,42,18-06-2024 13:00,35.12,23834,Belgium,0.44,Credit Card,16.52,Wall Clock,Electronics,Online,Not Returned,UPS,Berlin,Medium
+100599,SKU_1959,10,23-08-2023 01:00,16.8,55820,United Kingdom,0.45,paypall,29.4,Office Chair,Stationery,Online,Not Returned,UPS,London,Low
+100607,SKU_1909,27,03-07-2024 11:00,87.13,98293,Belgium,0.38,Bank Transfer,21.02,Backpack,Furniture,Online,Not Returned,Royal Mail,Amsterdam,Low
+100615,SKU_1871,11,05-07-2022 03:00,14.81,78437,United Kingdom,0.32,Credit Card,12.66,USB Cable,Stationery,In-store,Not Returned,Royal Mail,Rome,High
+100617,SKU_1429,42,21-04-2024 18:00,10.86,88215,Australia,0.42,Bank Transfer,21.75,Wireless Mouse,Stationery,In-store,Not Returned,FedEx,Amsterdam,High
+100637,SKU_1166,30,08-02-2023 03:00,25.87,61285,France,0.42,Credit Card,8.56,Desk Lamp,Electronics,In-store,Not Returned,FedEx,Amsterdam,High
+100638,SKU_1669,33,03-02-2023 01:00,79.38,34084,Australia,0,Credit Card,19.69,Backpack,Electronics,In-store,Returned,FedEx,Amsterdam,Medium
+100654,SKU_1420,40,04-01-2021 12:00,78.1,43575,United Kingdom,0.22,Credit Card,6.55,Office Chair,Furniture,In-store,Not Returned,UPS,London,Medium
+100727,SKU_1334,11,07-03-2021 12:00,91.01,91019,Italy,0.35,Bank Transfer,25.22,Wall Clock,Accessories,In-store,Not Returned,Royal Mail,Berlin,High
+100799,SKU_1336,33,16-07-2021 22:00,55.24,40141,Netherlands,0.18,paypall,16.43,Desk Lamp,Apparel,Online,Not Returned,UPS,Rome,Low
+100801,SKU_1306,46,03-05-2021 18:00,25.35,53963,Belgium,0.31,Bank Transfer,22.33,Office Chair,Electronics,Online,Not Returned,DHL,London,High
+100814,SKU_1288,16,11-01-2023 17:00,33.21,96572,Portugal,0.46,Bank Transfer,19.19,Wall Clock,Accessories,In-store,Returned,FedEx,Paris,High
+100819,SKU_1209,43,04-02-2025 18:00,8.77,98499,United States,0.07,paypall,7.89,Blue Pen,Apparel,Online,Not Returned,Royal Mail,Paris,Medium
+100825,SKU_1051,8,06-02-2025 07:00,86.96,,United Kingdom,0.48,paypall,13.76,Wireless Mouse,Apparel,Online,Not Returned,FedEx,Paris,Medium
+100837,SKU_1868,25,22-09-2024 17:00,25.96,54558,Germany,0.09,Credit Card,29.54,Headphones,Accessories,Online,Returned,UPS,Berlin,Medium
+100882,SKU_1799,33,26-12-2020 19:00,30.68,31728,United States,0.33,paypall,20.92,Blue Pen,Stationery,Online,Not Returned,Royal Mail,Rome,High
+100901,SKU_1113,12,18-11-2020 18:00,1.08,91928,Netherlands,0.31,Bank Transfer,15.69,T-shirt,Stationery,Online,Not Returned,FedEx,London,Medium
+100903,SKU_1418,5,11-03-2022 21:00,35.67,,France,0.26,Credit Card,21.28,Desk Lamp,Apparel,Online,Returned,UPS,Paris,Medium
+100917,SKU_1944,36,04-09-2020 04:00,90.3,97311,United States,0.11,Credit Card,6.42,Backpack,Electronics,In-store,Not Returned,UPS,London,Medium
+100944,SKU_1639,7,01-11-2021 07:00,90.27,57199,Sweden,0.43,Credit Card,21.38,Wireless Mouse,Furniture,In-store,Not Returned,UPS,Amsterdam,Low
+100969,SKU_1622,7,16-06-2023 00:00,58.87,,Germany,0.44,Credit Card,11.27,T-shirt,Electronics,Online,Not Returned,DHL,,High
+101006,SKU_1559,1,11-08-2025 21:00,31.75,23918,Netherlands,0.03,Bank Transfer,24.01,Blue Pen,Furniture,Online,Not Returned,UPS,Paris,Low
+101010,SKU_1826,32,08-05-2022 19:00,30.39,28277,Netherlands,0.37,Bank Transfer,29.89,Headphones,Stationery,In-store,Not Returned,UPS,Paris,Medium
+101049,SKU_1300,29,10-10-2021 12:00,91.37,11207,Sweden,0.43,Bank Transfer,23.06,Blue Pen,Accessories,Online,Not Returned,UPS,Rome,High
+101051,SKU_1948,13,22-09-2020 00:00,98.08,78297,Belgium,0.25,Credit Card,5.48,Notebook,Apparel,In-store,Not Returned,UPS,Rome,Medium
+101062,SKU_1594,-32,16-02-2020 10:00,-29.62,,Italy,0.26,paypall,,White Mug,Electronics,Online,Returned,FedEx,,Low
+101063,SKU_1304,2,26-05-2024 09:00,51.78,83677,Belgium,0.07,paypall,10.94,Notebook,Stationery,In-store,Not Returned,Royal Mail,Rome,Medium
+101067,SKU_1271,8,05-06-2024 11:00,20.32,98610,France,0.04,paypall,25.34,Headphones,Electronics,Online,Not Returned,Royal Mail,Berlin,High
+101076,SKU_1904,40,24-10-2023 23:00,71.88,40962,Italy,0.29,Credit Card,21.78,Backpack,Stationery,Online,Not Returned,UPS,London,Low
+101082,SKU_1031,23,03-02-2022 17:00,39.3,83462,Australia,0.34,Bank Transfer,18.34,Notebook,Furniture,In-store,Not Returned,FedEx,Paris,High
+101083,SKU_1028,36,10-06-2023 21:00,77.86,67186,Belgium,0.11,Credit Card,5.39,Wall Clock,Stationery,Online,Not Returned,DHL,Berlin,Low
+101085,SKU_1170,34,18-11-2022 08:00,49.13,36887,Netherlands,0.32,Credit Card,28.13,Wall Clock,Electronics,Online,Not Returned,DHL,Amsterdam,Medium
+101095,SKU_1186,34,07-07-2021 20:00,39.42,66347,United States,0.08,Bank Transfer,29.67,Notebook,Furniture,In-store,Not Returned,UPS,Amsterdam,High
+101132,SKU_1789,15,14-02-2021 20:00,70.54,53722,France,0.26,paypall,19.2,Blue Pen,Accessories,In-store,Not Returned,DHL,Berlin,Medium
+101147,SKU_1292,31,22-11-2024 07:00,41.59,66117,Belgium,0.01,Bank Transfer,23.67,Backpack,Stationery,Online,Not Returned,Royal Mail,Paris,Medium
+101177,SKU_1571,29,10-01-2024 05:00,2.53,50317,United Kingdom,0.11,Bank Transfer,27.35,T-shirt,Furniture,Online,Not Returned,FedEx,Amsterdam,Low
+101207,SKU_1421,33,04-11-2023 18:00,41.6,55291,Spain,0.1,Bank Transfer,26.03,Blue Pen,Accessories,Online,Not Returned,FedEx,London,Low
+101223,SKU_1265,23,30-06-2022 11:00,91.09,44311,Spain,0.03,paypall,9.25,Wireless Mouse,Accessories,Online,Not Returned,DHL,Berlin,Low
+101229,SKU_1089,32,07-08-2024 15:00,36.25,29069,Australia,0.21,paypall,8.25,Blue Pen,Electronics,Online,Not Returned,DHL,Berlin,Medium
+101252,SKU_1486,45,10-02-2020 12:00,45.16,94427,Netherlands,0.36,paypall,6.78,Wireless Mouse,Stationery,In-store,Not Returned,UPS,London,Medium
+101304,SKU_1399,34,24-01-2023 23:00,65.12,43583,Portugal,0.34,Bank Transfer,12.91,Wall Clock,Electronics,Online,Not Returned,DHL,Rome,High
+101316,SKU_1216,23,06-09-2022 19:00,74.76,78945,Netherlands,0.07,paypall,20.31,Notebook,Electronics,Online,Not Returned,UPS,London,Medium
+101316,SKU_1988,-6,23-07-2023 09:00,-24.19,,Portugal,1.520913396,paypall,,Blue Pen,Electronics,Online,Not Returned,UPS,,Low
+101355,SKU_1672,18,15-06-2023 08:00,62.93,44132,Italy,0.15,Bank Transfer,17.85,Wireless Mouse,Furniture,Online,Returned,FedEx,Amsterdam,Low
+101363,SKU_1741,22,07-08-2024 21:00,40.73,54213,United States,0.5,Credit Card,17.52,Notebook,Furniture,Online,Not Returned,DHL,Amsterdam,Medium
+101378,SKU_1458,24,19-06-2023 06:00,76.04,46200,Norway,0.33,paypall,6.02,Backpack,Furniture,In-store,Not Returned,DHL,Rome,Medium
+101379,SKU_1560,46,16-11-2021 08:00,49.59,14070,France,0.29,Credit Card,13.65,Desk Lamp,Apparel,In-store,Not Returned,UPS,London,Low
+101425,SKU_1773,30,07-10-2024 10:00,93.68,25314,Sweden,0.04,paypall,16.76,White Mug,Electronics,Online,Not Returned,FedEx,Amsterdam,Low
+101468,SKU_1311,31,20-02-2021 23:00,37.01,28181,United States,0.03,Credit Card,26.41,USB Cable,Furniture,Online,Not Returned,Royal Mail,London,Low
+101495,SKU_1345,42,17-01-2025 21:00,94.57,74739,Spain,0.49,Bank Transfer,12.67,Blue Pen,Furniture,In-store,Not Returned,UPS,Berlin,High
+101515,SKU_1495,17,25-11-2020 19:00,71.36,32353,Australia,0.13,Credit Card,5.32,Office Chair,Accessories,Online,Returned,UPS,Paris,High
+101532,SKU_1997,24,10-03-2022 12:00,85.48,93241,Portugal,0.29,Bank Transfer,22.3,USB Cable,Stationery,Online,Not Returned,DHL,London,High
+101539,SKU_1214,19,02-11-2020 08:00,39.04,98580,United Kingdom,0.17,Credit Card,25.94,Wall Clock,Accessories,In-store,Not Returned,FedEx,Amsterdam,Medium
+101577,SKU_1273,14,26-11-2020 16:00,5.17,85115,Germany,0.1,Credit Card,7.38,T-shirt,Stationery,Online,Not Returned,UPS,London,High
+101585,SKU_1514,12,30-08-2024 17:00,96.94,27887,Belgium,0.02,Bank Transfer,12.86,T-shirt,Furniture,In-store,Not Returned,FedEx,Amsterdam,Medium
+101593,SKU_1519,3,23-12-2024 11:00,39.15,40631,United States,0.27,paypall,24.69,White Mug,Electronics,In-store,Not Returned,Royal Mail,Rome,High
+101607,SKU_1451,10,16-05-2022 12:00,74.54,44519,Italy,0.48,Bank Transfer,21.14,Blue Pen,Apparel,In-store,Not Returned,DHL,Paris,Medium
+101620,SKU_1257,8,15-02-2021 21:00,79.2,47431,Italy,0.42,Bank Transfer,21.39,Desk Lamp,Apparel,In-store,Not Returned,DHL,Amsterdam,High
+101634,SKU_1743,44,24-08-2023 09:00,80.83,96937,Australia,0.05,Credit Card,19.61,Office Chair,Accessories,Online,Not Returned,Royal Mail,Amsterdam,High
+101650,SKU_1470,46,24-11-2024 06:00,52.17,90592,Netherlands,0.1,paypall,25.73,Desk Lamp,Accessories,In-store,Not Returned,DHL,Paris,High
+101658,SKU_1472,12,23-07-2022 03:00,91.95,66392,Germany,0.35,Credit Card,21.53,Notebook,Apparel,Online,Not Returned,DHL,Berlin,High
+101676,SKU_1420,40,04-06-2024 23:00,41.47,65328,United Kingdom,0.41,Bank Transfer,11.19,Backpack,Stationery,In-store,Returned,UPS,Berlin,High
+101722,SKU_1619,34,17-12-2023 17:00,59.81,15539,United Kingdom,0.39,Bank Transfer,17.84,Notebook,Stationery,In-store,Not Returned,UPS,Rome,Low
+101745,SKU_1847,22,15-02-2023 22:00,84.63,21215,Portugal,0.41,paypall,16.93,White Mug,Apparel,Online,Not Returned,UPS,Rome,Medium
+101755,SKU_1769,46,25-05-2024 05:00,65.17,17689,Germany,0.08,Bank Transfer,13.74,Wall Clock,Furniture,Online,Not Returned,DHL,Berlin,Low
+101825,SKU_1853,7,29-04-2023 11:00,88.66,52074,Belgium,0.18,Credit Card,21.18,Wall Clock,Accessories,In-store,Not Returned,UPS,Rome,High
+101832,SKU_1059,22,22-10-2021 19:00,68.52,96868,Germany,0.48,Credit Card,14.06,USB Cable,Stationery,In-store,Not Returned,FedEx,Amsterdam,Low
+101845,SKU_1398,41,29-01-2022 14:00,10.54,20319,United States,0.11,Bank Transfer,12.49,Wireless Mouse,Furniture,Online,Not Returned,FedEx,Paris,Medium
+101881,SKU_1381,22,10-10-2020 22:00,86.24,95653,Germany,0.11,Bank Transfer,15.35,White Mug,Furniture,Online,Not Returned,Royal Mail,Paris,Medium
+101903,SKU_1222,37,29-03-2024 22:00,44.66,88118,Australia,0.24,Bank Transfer,13.22,T-shirt,Electronics,In-store,Not Returned,FedEx,Amsterdam,High
+101906,SKU_1408,14,02-03-2021 09:00,13.69,43162,Norway,0.43,Bank Transfer,14.43,Headphones,Apparel,Online,Not Returned,DHL,London,Low
+101917,SKU_1859,4,20-02-2020 08:00,5.45,51654,Sweden,0.37,Credit Card,23.61,White Mug,Electronics,In-store,Not Returned,UPS,Paris,Low
+101919,SKU_1971,29,25-09-2021 20:00,81.74,93557,Belgium,0.11,paypall,23.67,Headphones,Electronics,In-store,Not Returned,DHL,London,High
+101980,SKU_1258,25,08-05-2024 00:00,86.95,94639,United Kingdom,0.29,Credit Card,13.81,Backpack,Stationery,Online,Returned,DHL,Amsterdam,High
+102016,SKU_1407,19,09-11-2021 14:00,19.97,70374,Belgium,0.3,Credit Card,24.83,T-shirt,Electronics,Online,Not Returned,UPS,Amsterdam,Low
+102019,SKU_1866,27,26-10-2021 00:00,71.6,,United Kingdom,0.29,paypall,16.83,Headphones,Apparel,Online,Not Returned,DHL,Rome,Low
+102024,SKU_1512,-37,24-01-2022 11:00,80.01,,United States,0.04,Bank Transfer,,Headphones,Stationery,Online,Not Returned,Royal Mail,,Medium
+102075,SKU_1953,34,12-01-2025 01:00,55.73,28811,Sweden,0.17,Credit Card,6.48,White Mug,Stationery,Online,Not Returned,UPS,Rome,High
+102078,SKU_1051,23,30-09-2024 12:00,85.53,89752,United Kingdom,0.35,Bank Transfer,21.71,Wall Clock,Electronics,In-store,Not Returned,UPS,Paris,Medium
+102127,SKU_1635,46,19-04-2024 17:00,44.45,95086,Sweden,0.23,paypall,9.02,Office Chair,Electronics,In-store,Not Returned,Royal Mail,Berlin,High
+102159,SKU_1521,15,17-11-2020 22:00,41.08,30140,Belgium,0.01,Credit Card,29.33,Wall Clock,Apparel,In-store,Not Returned,FedEx,London,Low
+102175,SKU_1474,-11,08-03-2022 02:00,58.39,,Norway,0.25,Credit Card,,Wall Clock,Stationery,In-store,Not Returned,Royal Mail,,Medium
+102187,SKU_1289,31,16-08-2020 06:00,46.15,73828,Sweden,0.44,Credit Card,21.12,T-shirt,Apparel,In-store,Not Returned,Royal Mail,Berlin,Low
+102221,SKU_1867,5,02-08-2024 18:00,92.06,77443,France,0,Credit Card,12.47,Desk Lamp,Electronics,Online,Not Returned,UPS,Amsterdam,Low
+102257,SKU_1814,38,09-07-2020 01:00,91.67,61629,Sweden,0.13,Bank Transfer,17.96,Wall Clock,Furniture,In-store,Not Returned,UPS,Berlin,Medium
+102292,SKU_1654,17,26-04-2024 17:00,31.52,24149,Australia,0.05,Credit Card,24.65,White Mug,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,High
+102352,SKU_1587,7,23-06-2020 12:00,7.15,28921,Spain,0.05,Credit Card,27.04,Wireless Mouse,Electronics,In-store,Not Returned,Royal Mail,London,High
+102355,SKU_1799,16,09-01-2023 23:00,92.5,98500,Australia,0.28,paypall,16.43,Office Chair,Electronics,In-store,Not Returned,Royal Mail,Amsterdam,High
+102387,SKU_1400,42,16-07-2024 08:00,57.92,58619,Norway,0.01,Credit Card,7.13,T-shirt,Furniture,Online,Not Returned,UPS,Amsterdam,Medium
+102405,SKU_1099,9,02-06-2024 12:00,81.17,64816,Germany,0.24,paypall,5.76,Notebook,Electronics,In-store,Not Returned,UPS,Rome,Medium
+102419,SKU_1668,31,31-08-2021 03:00,10.6,57382,Spain,0.2,Bank Transfer,18.22,USB Cable,Stationery,Online,Not Returned,DHL,Rome,High
+102431,SKU_1738,8,22-05-2021 04:00,84.86,23415,Italy,0.35,Credit Card,14.78,USB Cable,Accessories,Online,Not Returned,UPS,Paris,Medium
+102438,SKU_1820,1,02-10-2022 19:00,12.44,16555,Norway,0.47,Bank Transfer,29.86,Notebook,Apparel,In-store,Not Returned,FedEx,Amsterdam,Low
+102469,SKU_1558,33,27-04-2025 01:00,73.06,41226,Sweden,0.47,Credit Card,22.09,T-shirt,Accessories,In-store,Not Returned,FedEx,Paris,High
+102479,SKU_1886,37,27-10-2023 11:00,58.34,27159,Norway,0.11,paypall,28.3,T-shirt,Stationery,In-store,Not Returned,FedEx,London,High
+102496,SKU_1072,43,12-05-2025 03:00,3.33,11842,Netherlands,0.04,Bank Transfer,23.32,Desk Lamp,Electronics,Online,Not Returned,Royal Mail,Amsterdam,Medium
+102521,SKU_1725,34,08-07-2024 05:00,99.01,28955,France,0.3,Bank Transfer,18.98,T-shirt,Furniture,In-store,Not Returned,DHL,Rome,High
+102526,SKU_1449,46,24-10-2021 09:00,43.38,19776,Netherlands,0.08,Bank Transfer,14.49,T-shirt,Electronics,Online,Not Returned,DHL,London,High
+102589,SKU_1337,24,10-05-2022 21:00,13.42,25235,United Kingdom,0.04,paypall,10.59,Headphones,Electronics,Online,Returned,Royal Mail,Rome,Medium
+102590,SKU_1849,45,20-03-2023 00:00,94.54,49748,Netherlands,0.41,Credit Card,20.73,Blue Pen,Electronics,In-store,Not Returned,UPS,Berlin,Medium
+102594,SKU_1892,44,11-05-2023 07:00,27.23,36777,Australia,0,paypall,18.97,Wireless Mouse,Furniture,Online,Not Returned,Royal Mail,London,Medium
+102598,SKU_1811,-41,02-04-2023 10:00,33.4,,Spain,0.07,Credit Card,,Headphones,Stationery,Online,Not Returned,FedEx,,Low
+102607,SKU_1754,-45,08-11-2024 16:00,56.44,,Germany,0.23,paypall,,Notebook,Apparel,In-store,Not Returned,FedEx,,High
+102631,SKU_1030,32,31-12-2021 19:00,84.32,16132,Portugal,0.04,Credit Card,29.92,Wall Clock,Stationery,In-store,Not Returned,FedEx,Rome,Low
+102634,SKU_1596,-29,13-10-2023 20:00,-30.96,,United Kingdom,1.757673512,paypall,,T-shirt,Electronics,In-store,Not Returned,FedEx,,Low
+102639,SKU_1764,45,18-05-2024 16:00,67.37,12636,Germany,0.08,Bank Transfer,27.83,Desk Lamp,Accessories,Online,Returned,Royal Mail,Berlin,High
+102696,SKU_1051,4,24-07-2025 20:00,70.84,14978,Italy,0.36,Credit Card,23.18,Wireless Mouse,Electronics,Online,Not Returned,Royal Mail,Berlin,Medium
+102700,SKU_1308,34,30-09-2023 17:00,57.13,29628,Netherlands,0.1,Bank Transfer,5.9,Backpack,Apparel,In-store,Not Returned,FedEx,London,Medium
+102763,SKU_1392,28,23-08-2020 20:00,32.93,19357,Portugal,0.09,Credit Card,19.16,T-shirt,Apparel,In-store,Not Returned,Royal Mail,Amsterdam,High
+102765,SKU_1106,11,18-03-2021 03:00,45.85,67813,Norway,0.11,Credit Card,22.44,Notebook,Furniture,In-store,Not Returned,DHL,Rome,Low
+102775,SKU_1345,22,08-09-2020 18:00,47.32,73240,Portugal,0.32,paypall,11.59,Desk Lamp,Furniture,In-store,Not Returned,UPS,Rome,Low
+102781,SKU_1909,8,21-01-2023 13:00,75.32,48740,Spain,0.48,Credit Card,21.15,Backpack,Stationery,Online,Returned,DHL,Rome,High
+102795,SKU_1661,33,24-11-2020 09:00,61.78,,Norway,0.42,Credit Card,17.03,White Mug,Furniture,In-store,Not Returned,UPS,Paris,Medium
+102853,SKU_1422,39,17-02-2023 20:00,35.04,35263,United Kingdom,0.13,Credit Card,22.12,Office Chair,Accessories,In-store,Not Returned,DHL,Paris,High
+102866,SKU_1384,11,28-09-2020 11:00,45.1,,Italy,0.39,Credit Card,21.78,Desk Lamp,Electronics,In-store,Not Returned,FedEx,,Medium
+102869,SKU_1354,32,16-01-2020 01:00,65.78,37314,Belgium,0.04,Bank Transfer,28.56,Backpack,Electronics,In-store,Not Returned,UPS,Amsterdam,Medium
+102883,SKU_1740,8,17-01-2025 09:00,89.83,47573,United Kingdom,0.1,paypall,20.11,White Mug,Apparel,Online,Not Returned,UPS,London,Medium
+102921,SKU_1820,20,16-10-2021 19:00,59.02,59396,Australia,0.07,Bank Transfer,13.13,Office Chair,Electronics,In-store,Not Returned,DHL,Rome,Low
+102928,SKU_1973,1,19-03-2022 04:00,32.74,30661,Sweden,0.03,paypall,19.41,T-shirt,Accessories,Online,Not Returned,DHL,Paris,Low
+102948,SKU_1229,23,06-04-2024 01:00,36.96,10783,France,0.07,Bank Transfer,21.15,Backpack,Furniture,Online,Not Returned,Royal Mail,Amsterdam,Medium
+102948,SKU_1051,9,27-10-2024 01:00,13.95,24459,Norway,0.37,paypall,10.26,White Mug,Furniture,In-store,Not Returned,Royal Mail,Berlin,Low
+102953,SKU_1504,-6,16-05-2022 14:00,39.37,,Sweden,0.32,paypall,,Notebook,Apparel,Online,Returned,UPS,,Low
+102978,SKU_1810,21,24-08-2024 00:00,9.93,,Germany,0.29,paypall,12.24,Wireless Mouse,Accessories,In-store,Not Returned,UPS,,Low
+102988,SKU_1385,16,19-10-2022 22:00,79.22,89826,Belgium,0.22,paypall,12.32,Wall Clock,Stationery,In-store,Not Returned,UPS,London,Medium
+102998,SKU_1461,40,22-02-2023 19:00,97.5,52859,Portugal,0.03,Credit Card,7.6,Headphones,Accessories,Online,Not Returned,FedEx,London,High
+103005,SKU_1748,23,08-05-2023 15:00,35.47,13964,Netherlands,0.48,Bank Transfer,15.24,USB Cable,Stationery,Online,Not Returned,Royal Mail,Berlin,Low
+103051,SKU_1328,10,22-01-2020 03:00,4.39,30573,Italy,0.23,Credit Card,28.81,Notebook,Accessories,In-store,Not Returned,UPS,Amsterdam,High
+103052,SKU_1694,30,18-01-2022 23:00,83.37,58027,Portugal,0.47,paypall,11.54,Blue Pen,Electronics,In-store,Not Returned,Royal Mail,Paris,Low
+103060,SKU_1725,35,23-09-2021 18:00,49.02,50999,Australia,0.16,Credit Card,10.11,Backpack,Stationery,In-store,Not Returned,DHL,Rome,High
+103089,SKU_1981,2,24-12-2020 09:00,72.92,47303,Germany,0.4,Bank Transfer,18.8,USB Cable,Accessories,In-store,Not Returned,Royal Mail,Berlin,Medium
+103098,SKU_1071,2,19-11-2021 14:00,10.27,38359,Spain,0,Credit Card,27.12,Blue Pen,Furniture,Online,Returned,UPS,Amsterdam,High
+103111,SKU_1677,12,06-08-2024 19:00,14.9,41316,Norway,0.41,paypall,24.5,Wall Clock,Stationery,Online,Not Returned,UPS,London,Low
+103114,SKU_1010,24,14-12-2020 14:00,98.35,59318,France,0.47,Credit Card,5.49,Desk Lamp,Furniture,Online,Not Returned,FedEx,Rome,Low
+103159,SKU_1731,2,22-12-2022 06:00,21.63,47024,Spain,0.42,paypall,18.79,White Mug,Furniture,In-store,Not Returned,DHL,Berlin,High
+103174,SKU_1281,36,14-12-2020 22:00,26.02,22990,Norway,0.08,Bank Transfer,27.14,T-shirt,Stationery,Online,Not Returned,UPS,Rome,Medium
+103191,SKU_1259,23,05-05-2020 20:00,44.93,80522,France,0.21,paypall,14.12,Blue Pen,Furniture,Online,Returned,DHL,Amsterdam,Low
+103196,SKU_1541,42,26-04-2021 16:00,37.69,46057,Spain,0.01,Credit Card,5.95,Office Chair,Apparel,In-store,Not Returned,UPS,London,High
+103212,SKU_1970,3,03-12-2021 03:00,2.16,87642,Spain,0.27,Credit Card,9.18,Backpack,Apparel,In-store,Not Returned,Royal Mail,Paris,High
+103247,SKU_1033,12,16-01-2025 17:00,66.1,16291,France,0.02,Bank Transfer,23.11,White Mug,Electronics,In-store,Not Returned,UPS,London,Medium
+103267,SKU_1714,20,28-01-2020 10:00,23.94,74911,Sweden,0.01,Bank Transfer,28.39,White Mug,Furniture,Online,Not Returned,Royal Mail,Berlin,Medium
+103285,SKU_1249,35,19-03-2021 08:00,18.65,27098,Spain,0.01,paypall,8.57,Office Chair,Apparel,Online,Not Returned,Royal Mail,Berlin,Low
+103293,SKU_1300,40,31-07-2025 14:00,85.93,53349,Portugal,0.18,Credit Card,7.06,Blue Pen,Accessories,Online,Not Returned,Royal Mail,Berlin,Low
+103303,SKU_1479,17,18-08-2025 18:00,68.07,16825,France,0.43,Credit Card,8.68,Headphones,Stationery,Online,Not Returned,FedEx,London,Low
+103317,SKU_1025,37,12-01-2021 12:00,63.26,23276,United Kingdom,0.12,Credit Card,11.08,Wall Clock,Accessories,In-store,Not Returned,UPS,Amsterdam,High
+103321,SKU_1326,2,16-09-2023 08:00,49.46,72457,United States,0.09,paypall,8.32,Wall Clock,Apparel,Online,Returned,UPS,Amsterdam,Medium
+103340,SKU_1112,15,25-01-2025 12:00,51.51,85232,Norway,0.42,Bank Transfer,16.39,T-shirt,Apparel,In-store,Not Returned,FedEx,Berlin,Low
+103358,SKU_1878,40,23-09-2020 21:00,88.63,46144,Sweden,0.15,Credit Card,7.09,Wall Clock,Stationery,Online,Returned,UPS,Rome,Low
+103376,SKU_1840,46,15-08-2022 15:00,92.8,14461,Spain,0.21,paypall,11.94,Notebook,Furniture,In-store,Not Returned,DHL,Paris,Medium
+103400,SKU_1967,2,17-02-2024 16:00,22.22,21238,United States,0.43,Bank Transfer,20.45,Notebook,Furniture,In-store,Not Returned,FedEx,Rome,Low
+103411,SKU_1600,19,15-02-2025 03:00,68.81,76414,United States,0.06,paypall,18.94,Blue Pen,Furniture,In-store,Not Returned,DHL,Amsterdam,Low
+103413,SKU_1559,15,05-10-2023 19:00,57.74,53476,Australia,0.22,Credit Card,19.84,USB Cable,Accessories,Online,Not Returned,DHL,Amsterdam,Low
+103420,SKU_1427,40,26-10-2021 08:00,7.59,93682,Norway,0.14,paypall,27.39,Notebook,Furniture,Online,Not Returned,UPS,Rome,Low
+103435,SKU_1685,17,14-03-2021 21:00,15.87,,Italy,0.4,paypall,15.62,USB Cable,Furniture,Online,Returned,UPS,,High
+103436,SKU_1950,37,31-07-2022 05:00,34.7,93124,Belgium,0.13,Bank Transfer,9.85,Desk Lamp,Apparel,In-store,Not Returned,UPS,Rome,Medium
+103449,SKU_1971,42,27-05-2025 17:00,61.95,84035,Germany,0.46,Bank Transfer,5.41,Office Chair,Furniture,In-store,Not Returned,DHL,Rome,High
+103468,SKU_1745,46,27-07-2023 05:00,65.33,40712,United Kingdom,0.37,paypall,17.59,T-shirt,Accessories,In-store,Not Returned,UPS,Berlin,Medium
+103474,SKU_1796,5,05-01-2025 01:00,95.89,13836,Spain,0.14,Credit Card,23.54,Office Chair,Furniture,In-store,Not Returned,FedEx,Paris,High
+103485,SKU_1659,44,30-12-2024 13:00,85.09,96286,United States,0.25,paypall,7.94,Backpack,Electronics,Online,Not Returned,UPS,Amsterdam,High
+103487,SKU_1682,32,18-07-2022 18:00,99.56,61490,Spain,0.17,Bank Transfer,24.31,Backpack,Electronics,Online,Not Returned,UPS,Berlin,Medium
+103498,SKU_1260,44,14-12-2023 22:00,84.82,63141,Portugal,0.5,Bank Transfer,21.48,Desk Lamp,Apparel,Online,Not Returned,Royal Mail,Rome,High
+103514,SKU_1456,2,23-05-2023 10:00,33.31,44243,Italy,0.35,Credit Card,17.53,USB Cable,Furniture,In-store,Not Returned,FedEx,Paris,High
+103515,SKU_1706,3,09-01-2022 13:00,82.52,54850,Netherlands,0.38,Bank Transfer,13.36,Wall Clock,Apparel,Online,Not Returned,Royal Mail,Berlin,Low
+103532,SKU_1306,20,05-10-2023 10:00,77,94165,Portugal,0.44,Bank Transfer,16.36,Blue Pen,Apparel,In-store,Not Returned,UPS,Berlin,High
+103543,SKU_1334,36,16-07-2023 04:00,11.87,22790,Netherlands,0.43,paypall,19.06,Blue Pen,Stationery,Online,Not Returned,DHL,Paris,High
+103573,SKU_1989,42,08-09-2023 23:00,59.71,56621,United States,0.32,Credit Card,29.38,Office Chair,Electronics,Online,Returned,UPS,Amsterdam,Low
+103590,SKU_1333,23,18-05-2023 00:00,3.69,94637,Portugal,0.24,paypall,14.04,Headphones,Electronics,In-store,Not Returned,FedEx,Paris,Low
+103599,SKU_1937,47,20-02-2022 04:00,17.37,95547,Sweden,0.09,Bank Transfer,13.85,Desk Lamp,Apparel,In-store,Not Returned,Royal Mail,Berlin,High
+103608,SKU_1165,9,12-07-2023 01:00,40.85,50862,Sweden,0.47,paypall,13.32,Backpack,Apparel,In-store,Not Returned,DHL,Berlin,Medium
+103625,SKU_1180,36,30-06-2022 09:00,58.34,49557,Portugal,0.09,Bank Transfer,7.83,T-shirt,Electronics,In-store,Not Returned,DHL,London,Low
+103626,SKU_1699,49,15-01-2021 13:00,28.81,41006,Spain,0.14,Credit Card,21.97,Headphones,Furniture,In-store,Not Returned,UPS,Rome,Low
+103631,SKU_1815,-19,06-05-2020 01:00,79.42,,Germany,0.46,Credit Card,,Notebook,Accessories,In-store,Not Returned,Royal Mail,,Low
+103654,SKU_1653,47,06-07-2023 19:00,39.21,78128,Netherlands,0.1,Credit Card,8.64,Blue Pen,Accessories,In-store,Not Returned,UPS,Paris,Medium
+103657,SKU_1469,-15,01-02-2022 16:00,23.05,,Germany,0.01,Credit Card,,Backpack,Stationery,In-store,Not Returned,Royal Mail,,Low
+103679,SKU_1768,-20,06-10-2021 02:00,73.21,,United Kingdom,0.04,paypall,,USB Cable,Electronics,Online,Not Returned,UPS,,Low
+103681,SKU_1904,4,08-01-2021 11:00,29.74,20025,Sweden,0.44,Bank Transfer,24.37,Backpack,Apparel,In-store,Not Returned,DHL,Amsterdam,High
+103687,SKU_1087,19,30-06-2024 05:00,29.26,38383,United Kingdom,0.44,paypall,17.28,White Mug,Furniture,In-store,Not Returned,FedEx,Rome,Medium
+103696,SKU_1200,24,22-07-2020 14:00,65.72,27381,United Kingdom,0.09,Bank Transfer,20.03,Backpack,Electronics,Online,Not Returned,Royal Mail,Amsterdam,High
+103729,SKU_1976,49,16-11-2020 17:00,75.41,86020,United States,0.15,Credit Card,13.23,White Mug,Stationery,In-store,Not Returned,Royal Mail,Rome,Medium
+103743,SKU_1230,46,11-12-2021 03:00,36.86,38017,France,0.36,Bank Transfer,13.37,White Mug,Furniture,Online,Not Returned,UPS,Amsterdam,Medium
+103754,SKU_1202,23,12-05-2020 22:00,5.76,19358,Sweden,0.03,Credit Card,22.62,White Mug,Stationery,In-store,Not Returned,Royal Mail,London,Medium
+103771,SKU_1705,17,17-03-2021 00:00,96.37,36065,Netherlands,0.44,Bank Transfer,13.16,T-shirt,Furniture,Online,Not Returned,DHL,Amsterdam,Medium
+103779,SKU_1470,35,27-03-2025 06:00,19.43,61489,Spain,0.11,Bank Transfer,24.24,Backpack,Furniture,Online,Not Returned,FedEx,Paris,Medium
+103796,SKU_1209,31,17-02-2025 23:00,48.95,51656,Italy,0.42,Bank Transfer,24.52,T-shirt,Accessories,Online,Not Returned,DHL,Amsterdam,Medium
+103809,SKU_1219,29,04-10-2024 00:00,27.69,62801,United Kingdom,0.03,Bank Transfer,11.21,Desk Lamp,Electronics,Online,Not Returned,UPS,Rome,High
+103825,SKU_1760,43,11-01-2023 21:00,82.55,37817,Belgium,0.44,paypall,12.32,Notebook,Furniture,In-store,Not Returned,FedEx,London,High
+103841,SKU_1013,31,16-02-2023 21:00,96.4,75763,France,0.29,Bank Transfer,9.66,USB Cable,Stationery,In-store,Not Returned,DHL,Rome,Medium
+103846,SKU_1583,20,14-10-2023 13:00,52.12,39623,Norway,0.08,Credit Card,13.84,Wall Clock,Apparel,Online,Not Returned,UPS,London,Medium
+103849,SKU_1169,1,07-08-2020 19:00,93.04,18425,Spain,0.44,Credit Card,20.99,Backpack,Electronics,In-store,Not Returned,Royal Mail,Paris,Low
+103857,SKU_1955,39,03-06-2023 11:00,64.54,46612,Germany,0.02,Bank Transfer,28.36,Headphones,Stationery,In-store,Not Returned,UPS,Berlin,Low
+103877,SKU_1208,16,23-06-2023 20:00,40.45,30124,Italy,0.48,Bank Transfer,11.11,Backpack,Stationery,In-store,Returned,Royal Mail,Paris,Low
+103879,SKU_1111,12,16-02-2023 01:00,55.23,36621,United Kingdom,0.03,paypall,5.89,White Mug,Stationery,Online,Not Returned,Royal Mail,Berlin,High
+103881,SKU_1013,27,21-02-2022 17:00,72.61,58333,Portugal,0.21,Bank Transfer,26.96,White Mug,Apparel,In-store,Not Returned,Royal Mail,Paris,Medium
+103889,SKU_1869,5,31-12-2021 08:00,98.88,16931,Spain,0.34,Bank Transfer,18.76,Notebook,Accessories,Online,Not Returned,UPS,Rome,High
+103917,SKU_1272,22,28-03-2025 12:00,70.72,43164,Belgium,0.42,paypall,23.78,Notebook,Stationery,Online,Not Returned,UPS,London,High
+103969,SKU_1786,13,13-10-2020 17:00,38.2,44834,United Kingdom,0.23,paypall,12.08,Backpack,Apparel,In-store,Not Returned,Royal Mail,Rome,Low
+103991,SKU_1988,3,08-04-2023 14:00,82.49,79730,Belgium,0.29,paypall,5.01,Backpack,Electronics,Online,Not Returned,UPS,London,Low
+104000,SKU_1243,35,27-01-2020 01:00,86.02,,Spain,0.26,Credit Card,10.64,USB Cable,Apparel,Online,Not Returned,FedEx,,Low
+104011,SKU_1986,45,11-12-2020 07:00,90.31,64478,Italy,0.38,Credit Card,5.61,Office Chair,Stationery,Online,Not Returned,DHL,Amsterdam,High
+104014,SKU_1118,16,19-01-2020 12:00,46.69,10690,United States,0.07,Credit Card,27.86,Desk Lamp,Accessories,In-store,Not Returned,FedEx,Paris,High
+104015,SKU_1553,31,15-05-2023 05:00,75.9,29833,Netherlands,0.06,Bank Transfer,21.42,Wireless Mouse,Stationery,In-store,Not Returned,FedEx,Amsterdam,Medium
+104055,SKU_1509,8,11-03-2021 15:00,68.24,79891,Sweden,0.47,Credit Card,15.99,T-shirt,Stationery,In-store,Not Returned,DHL,Berlin,Medium
+104090,SKU_1343,19,11-12-2021 00:00,31.32,95920,Italy,0.26,paypall,6.25,Wireless Mouse,Furniture,Online,Not Returned,UPS,London,Medium
+104122,SKU_1339,9,28-04-2023 07:00,64.73,40351,Portugal,0.23,Credit Card,21.25,White Mug,Apparel,Online,Returned,Royal Mail,London,High
+104136,SKU_1525,5,17-12-2020 01:00,79.97,21910,Belgium,0.28,Credit Card,19.58,Notebook,Apparel,In-store,Not Returned,UPS,Paris,High
+104138,SKU_1436,30,10-08-2020 20:00,61.76,,Spain,0.15,Credit Card,29.67,Wireless Mouse,Stationery,Online,Not Returned,Royal Mail,Amsterdam,Medium
+104170,SKU_1764,11,14-10-2024 19:00,81.93,88581,Norway,0.18,paypall,25.79,Notebook,Stationery,In-store,Not Returned,Royal Mail,Berlin,Medium
+104200,SKU_1966,21,19-01-2024 01:00,61.38,84421,Sweden,0.1,paypall,6.55,Desk Lamp,Apparel,In-store,Not Returned,FedEx,London,Low
+104235,SKU_1381,43,25-06-2025 03:00,78.56,,Belgium,0.01,Credit Card,8.56,White Mug,Electronics,Online,Not Returned,Royal Mail,Amsterdam,High
+104258,SKU_1614,29,12-03-2024 05:00,6.89,44551,France,0.41,Bank Transfer,22.53,Notebook,Electronics,In-store,Not Returned,FedEx,Paris,Medium
+104263,SKU_1231,38,08-03-2020 20:00,79.57,67710,Netherlands,0.39,Bank Transfer,26.47,Desk Lamp,Apparel,Online,Not Returned,UPS,Berlin,Low
+104302,SKU_1050,8,16-03-2025 15:00,74.88,98832,Netherlands,0.05,paypall,23.53,Wireless Mouse,Furniture,Online,Not Returned,DHL,Berlin,High
+104321,SKU_1270,6,11-09-2022 09:00,47.71,23348,United Kingdom,0.11,Credit Card,9.91,Notebook,Accessories,Online,Not Returned,Royal Mail,Paris,Low
+104329,SKU_1859,15,02-02-2022 00:00,4.05,61903,Australia,0.16,Bank Transfer,14.11,Wireless Mouse,Apparel,Online,Not Returned,Royal Mail,Berlin,Low
+104331,SKU_1228,19,29-04-2021 00:00,43.47,28783,Norway,0.23,Credit Card,14.66,Desk Lamp,Accessories,In-store,Returned,DHL,Paris,Low
+104349,SKU_1459,4,20-01-2025 11:00,93.61,28651,France,0.32,Bank Transfer,11.36,Notebook,Apparel,Online,Not Returned,UPS,Rome,High
+104369,SKU_1977,40,23-12-2021 06:00,53.71,22908,United Kingdom,0.17,Credit Card,19.33,White Mug,Electronics,In-store,Returned,Royal Mail,Amsterdam,Medium
+104400,SKU_1768,9,06-08-2025 07:00,66.03,42618,Sweden,0.12,paypall,9.55,T-shirt,Furniture,In-store,Returned,Royal Mail,Rome,Low
+104412,SKU_1411,45,14-08-2025 06:00,15.2,17585,Belgium,0.26,Credit Card,5.26,Desk Lamp,Apparel,In-store,Not Returned,FedEx,Rome,Medium
+104428,SKU_1505,23,25-11-2024 04:00,35.97,33830,United States,0.17,paypall,11.45,T-shirt,Apparel,In-store,Not Returned,UPS,Rome,High
+104430,SKU_1191,33,14-03-2025 10:00,79.44,58511,Portugal,0.3,Credit Card,10.13,Wall Clock,Accessories,In-store,Not Returned,Royal Mail,Berlin,Low
+104433,SKU_1106,3,03-05-2024 21:00,80.56,75520,Portugal,0.38,Bank Transfer,10.77,Headphones,Electronics,In-store,Returned,FedEx,Paris,Medium
+104476,SKU_1244,18,23-02-2023 08:00,47.22,81251,United Kingdom,0.21,paypall,6.29,USB Cable,Apparel,In-store,Not Returned,UPS,Amsterdam,High
+104486,SKU_1053,39,02-01-2023 02:00,26.03,26183,Belgium,0.44,Bank Transfer,20.2,Desk Lamp,Electronics,In-store,Not Returned,FedEx,Berlin,Medium
+104487,SKU_1930,46,27-09-2022 09:00,71.89,51559,Belgium,0.33,Bank Transfer,19.69,White Mug,Apparel,In-store,Not Returned,FedEx,Rome,High
+104507,SKU_1825,6,27-05-2021 13:00,94.98,,United Kingdom,0.02,paypall,19.27,Notebook,Accessories,Online,Not Returned,FedEx,Amsterdam,Low
+104509,SKU_1389,49,06-04-2025 21:00,45.06,88175,Portugal,0.26,Credit Card,18.96,Wireless Mouse,Furniture,In-store,Not Returned,UPS,London,Low
+104516,SKU_1371,5,22-06-2025 08:00,26.72,68105,Spain,0.07,paypall,23.41,Blue Pen,Accessories,Online,Not Returned,FedEx,Amsterdam,High
+104521,SKU_1780,36,07-03-2022 08:00,74.18,16675,Netherlands,0.31,paypall,8.88,Desk Lamp,Furniture,In-store,Not Returned,UPS,Amsterdam,Low
+104522,SKU_1288,16,04-04-2022 08:00,64.44,65172,Belgium,0.01,paypall,24.68,Desk Lamp,Accessories,Online,Not Returned,UPS,Rome,Medium
+104554,SKU_1170,7,15-08-2023 01:00,99.43,15938,Portugal,0.22,paypall,10.4,T-shirt,Stationery,Online,Returned,UPS,Amsterdam,Medium
+104570,SKU_1281,33,25-01-2025 01:00,31.32,75293,Sweden,0.18,Bank Transfer,9.62,Blue Pen,Accessories,Online,Not Returned,Royal Mail,Berlin,Medium
+104576,SKU_1016,28,04-07-2021 19:00,83.95,22598,Australia,0.3,Bank Transfer,29.37,Notebook,Electronics,Online,Returned,FedEx,Berlin,Medium
+104616,SKU_1770,46,15-01-2024 10:00,8.99,99119,United States,0.18,Bank Transfer,14.85,Office Chair,Apparel,In-store,Not Returned,UPS,Amsterdam,Low
+104626,SKU_1235,16,26-04-2024 13:00,93,11112,France,0.14,Credit Card,29.28,Headphones,Electronics,Online,Not Returned,FedEx,Amsterdam,Medium
+104642,SKU_1726,24,20-02-2022 15:00,40.86,45351,Sweden,0.15,Credit Card,18.5,Desk Lamp,Furniture,Online,Returned,DHL,Amsterdam,Medium
+104646,SKU_1226,35,14-09-2021 17:00,7,36845,Italy,0.13,Credit Card,26.5,Wall Clock,Stationery,In-store,Not Returned,FedEx,Berlin,High
+104655,SKU_1538,15,10-10-2024 08:00,25.97,30787,United States,0.2,Credit Card,12.71,Office Chair,Accessories,Online,Not Returned,DHL,Amsterdam,Medium
+104677,SKU_1437,18,29-04-2021 14:00,30.15,54140,United Kingdom,0.12,Credit Card,29.95,Notebook,Stationery,Online,Not Returned,Royal Mail,London,High
+104694,SKU_1848,12,11-10-2021 06:00,90.37,39153,Portugal,0.45,Bank Transfer,6.55,Blue Pen,Furniture,Online,Not Returned,FedEx,Paris,High
+104695,SKU_1815,42,17-06-2021 15:00,1.73,34829,Italy,0.19,paypall,16.65,Wall Clock,Accessories,In-store,Not Returned,UPS,Paris,Medium
+104696,SKU_1176,21,01-06-2023 00:00,45.81,88315,Netherlands,0.31,paypall,17.53,Blue Pen,Apparel,In-store,Not Returned,UPS,London,Medium
+104708,SKU_1433,31,14-04-2023 23:00,77.36,36842,Belgium,0.04,paypall,18.94,USB Cable,Accessories,In-store,Not Returned,FedEx,Berlin,Medium
+104718,SKU_1300,23,24-12-2023 08:00,9.96,,Australia,0.11,paypall,6.37,Desk Lamp,Stationery,In-store,Not Returned,FedEx,Berlin,Medium
+104791,SKU_1051,2,08-09-2021 23:00,58.62,40304,Spain,0.15,Bank Transfer,28.11,Notebook,Stationery,Online,Not Returned,UPS,Amsterdam,Low
+104809,SKU_1044,43,08-02-2020 21:00,70.43,94581,Belgium,0.29,Bank Transfer,14.27,Blue Pen,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,Low
+104825,SKU_1964,17,16-07-2024 12:00,77.93,45485,Australia,0.36,Bank Transfer,5.75,USB Cable,Apparel,Online,Not Returned,FedEx,Berlin,Medium
+104838,SKU_1457,11,20-07-2022 04:00,96.7,13125,Netherlands,0.1,Bank Transfer,14.45,White Mug,Accessories,In-store,Not Returned,UPS,Berlin,Low
+104847,SKU_1535,32,10-11-2024 19:00,15.97,42995,Netherlands,0.04,Bank Transfer,15.04,White Mug,Apparel,Online,Not Returned,FedEx,Amsterdam,Low
+104889,SKU_1304,42,23-11-2021 17:00,71.67,,Sweden,0.34,Credit Card,24.64,USB Cable,Electronics,In-store,Not Returned,FedEx,Rome,Low
+104902,SKU_1867,5,06-11-2023 07:00,98.01,70610,Belgium,0.15,paypall,19.6,T-shirt,Furniture,Online,Not Returned,FedEx,Rome,High
+104902,SKU_1629,20,24-03-2024 06:00,89.01,72402,Spain,0.25,Credit Card,10.72,Notebook,Furniture,In-store,Not Returned,DHL,London,High
+104922,SKU_1180,10,07-05-2021 19:00,85.01,43897,Italy,0.38,Bank Transfer,9.94,White Mug,Apparel,In-store,Not Returned,UPS,Amsterdam,High
+104942,SKU_1109,43,08-04-2025 14:00,28.09,23802,United States,0.19,paypall,22.61,T-shirt,Electronics,In-store,Not Returned,FedEx,Berlin,High
+104952,SKU_1111,14,03-10-2024 06:00,48.57,40641,France,0.45,Credit Card,29.15,T-shirt,Electronics,Online,Not Returned,DHL,Berlin,High
+104957,SKU_1736,30,26-07-2025 15:00,10.62,29223,Norway,0.29,paypall,11.82,USB Cable,Furniture,Online,Not Returned,UPS,Amsterdam,Medium
+104959,SKU_1440,1,14-02-2022 19:00,25.05,56268,Belgium,0.46,Credit Card,18.43,USB Cable,Stationery,Online,Not Returned,UPS,Berlin,Low
+104983,SKU_1951,20,12-05-2022 23:00,33.23,35714,France,0.46,paypall,28.69,Desk Lamp,Furniture,Online,Not Returned,UPS,Paris,Low
+104983,SKU_1406,13,03-08-2024 09:00,57.15,80625,Belgium,0.25,paypall,29.13,USB Cable,Accessories,Online,Returned,FedEx,Berlin,Low
+104994,SKU_1227,-2,23-08-2020 05:00,66.63,,Belgium,0.13,Credit Card,,T-shirt,Apparel,In-store,Not Returned,UPS,,Medium
+104999,SKU_1336,29,09-03-2025 02:00,80.13,23733,Spain,0.31,Credit Card,10.03,Blue Pen,Accessories,In-store,Not Returned,UPS,London,Low
+105004,SKU_1873,27,26-11-2021 14:00,53.53,66372,United States,0.11,paypall,7.84,Blue Pen,Stationery,Online,Not Returned,UPS,Amsterdam,Low
+105017,SKU_1829,42,08-03-2023 18:00,30.07,28153,United States,0.48,Credit Card,13.8,Wireless Mouse,Stationery,In-store,Not Returned,Royal Mail,London,Medium
+105039,SKU_1645,37,11-08-2020 16:00,94.27,15439,United States,0.14,Credit Card,18.58,Office Chair,Furniture,Online,Not Returned,FedEx,Paris,Medium
+105041,SKU_1621,48,23-02-2025 06:00,24.25,47965,Netherlands,0.36,Bank Transfer,18.34,Backpack,Stationery,Online,Not Returned,FedEx,Paris,High
+105050,SKU_1740,25,06-03-2023 01:00,67.45,25081,United Kingdom,0.06,paypall,9.52,Wall Clock,Apparel,In-store,Not Returned,DHL,Rome,High
+105149,SKU_1242,11,10-03-2023 19:00,72.69,65894,Norway,0.1,paypall,19.28,Office Chair,Accessories,In-store,Not Returned,DHL,Rome,Low
+105156,SKU_1770,24,18-06-2024 02:00,60.2,31659,Belgium,0.48,paypall,6.97,USB Cable,Electronics,Online,Not Returned,UPS,Berlin,Medium
+105191,SKU_1433,13,27-05-2025 22:00,37.41,35115,Spain,0.2,Credit Card,15.9,Headphones,Electronics,Online,Not Returned,FedEx,Paris,Medium
+105209,SKU_1841,44,04-11-2020 17:00,9.08,50774,Portugal,0.44,Bank Transfer,29.92,Desk Lamp,Apparel,In-store,Not Returned,DHL,Berlin,Low
+105220,SKU_1761,44,07-05-2025 03:00,80.49,43582,Norway,0.09,Credit Card,15.6,Headphones,Furniture,Online,Not Returned,UPS,London,High
+105224,SKU_1620,49,02-08-2025 17:00,78.29,17487,France,0.16,paypall,10.32,Wall Clock,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,High
+105282,SKU_1521,12,16-07-2024 13:00,2.31,10296,United Kingdom,0.32,Credit Card,9.17,Wall Clock,Stationery,In-store,Not Returned,Royal Mail,Rome,Low
+105287,SKU_1548,23,21-02-2020 01:00,69.8,86142,Netherlands,0.2,paypall,19.76,White Mug,Electronics,Online,Not Returned,Royal Mail,Rome,Low
+105291,SKU_1440,48,22-08-2024 19:00,69.28,84871,Italy,0.23,Credit Card,20.6,Notebook,Electronics,Online,Not Returned,DHL,Rome,High
+105293,SKU_1265,3,20-03-2023 15:00,11.58,11557,Norway,0.15,paypall,18.17,Headphones,Furniture,In-store,Not Returned,UPS,Amsterdam,High
+105310,SKU_1107,45,23-12-2021 20:00,93.84,72816,France,0.38,paypall,7.02,Wall Clock,Apparel,Online,Not Returned,UPS,Berlin,Medium
+105327,SKU_1434,1,31-12-2024 21:00,5.63,13097,Italy,0.26,paypall,14.17,T-shirt,Apparel,Online,Not Returned,Royal Mail,Rome,Low
+105337,SKU_1163,44,20-04-2024 18:00,39.67,50837,United States,0.26,Credit Card,6.97,Blue Pen,Accessories,Online,Returned,Royal Mail,Berlin,Low
+105351,SKU_1435,25,15-04-2023 06:00,59.79,86973,Sweden,0.41,paypall,6.57,Blue Pen,Accessories,In-store,Not Returned,Royal Mail,Rome,Low
+105378,SKU_1824,3,21-11-2023 02:00,51.1,62034,United States,0.44,Credit Card,13.5,Wall Clock,Apparel,Online,Not Returned,DHL,Amsterdam,Medium
+105397,SKU_1624,9,27-05-2022 07:00,29.87,73524,Netherlands,0.27,paypall,17.23,Blue Pen,Apparel,In-store,Not Returned,DHL,Amsterdam,High
+105435,SKU_1196,15,19-04-2021 11:00,74.9,76158,United States,0.13,paypall,26.69,Backpack,Furniture,Online,Not Returned,UPS,Berlin,Medium
+105468,SKU_1252,6,15-07-2025 12:00,74.36,82415,Netherlands,0.4,paypall,12.89,Wall Clock,Stationery,In-store,Not Returned,DHL,Amsterdam,High
+105486,SKU_1890,7,30-01-2020 20:00,20.99,29121,Netherlands,0.39,Bank Transfer,5.73,Backpack,Electronics,In-store,Not Returned,Royal Mail,Rome,High
+105492,SKU_1297,35,18-12-2023 05:00,11.39,,Germany,0.22,paypall,20.28,T-shirt,Electronics,Online,Not Returned,Royal Mail,,High
+105520,SKU_1092,36,18-08-2020 15:00,85.85,27504,United States,0.05,Credit Card,8.11,Backpack,Electronics,Online,Not Returned,DHL,Amsterdam,Low
+105566,SKU_1512,20,30-01-2023 04:00,61.04,25841,United States,0.22,Bank Transfer,16.37,Desk Lamp,Accessories,In-store,Not Returned,FedEx,Paris,Medium
+105569,SKU_1346,44,12-02-2020 08:00,70.44,24667,France,0.12,Credit Card,21.54,White Mug,Apparel,In-store,Not Returned,DHL,Rome,Low
+105577,SKU_1687,37,11-02-2021 17:00,86.8,54685,Australia,0.41,Bank Transfer,5.89,Office Chair,Stationery,Online,Not Returned,FedEx,London,Medium
+105586,SKU_1034,24,26-11-2020 01:00,70.92,63820,United States,0.39,paypall,5.18,Desk Lamp,Apparel,Online,Not Returned,Royal Mail,Berlin,Medium
+105589,SKU_1975,24,09-09-2023 13:00,44.78,68391,France,0.28,Credit Card,26.67,Wall Clock,Accessories,Online,Not Returned,FedEx,London,Medium
+105618,SKU_1342,1,05-01-2025 05:00,71.87,72201,Spain,0.08,paypall,12.73,Headphones,Accessories,In-store,Returned,Royal Mail,London,Low
+105623,SKU_1434,-17,24-09-2024 00:00,-34.21,,Sweden,0.19,Credit Card,,Office Chair,Stationery,Online,Not Returned,FedEx,,Low
+105636,SKU_1541,33,04-01-2021 05:00,49.44,14669,Germany,0.48,Bank Transfer,10.17,Wireless Mouse,Accessories,In-store,Not Returned,Royal Mail,Rome,Medium
+105639,SKU_1369,4,09-02-2025 19:00,5.79,51110,United States,0.17,Credit Card,23.81,Wireless Mouse,Furniture,Online,Not Returned,UPS,Paris,Low
+105668,SKU_1350,33,14-08-2020 05:00,32.29,16908,Germany,0.1,Credit Card,5.53,Wireless Mouse,Electronics,Online,Returned,UPS,Rome,Medium
+105695,SKU_1307,7,10-10-2020 07:00,42.69,34943,Norway,0.44,paypall,20.36,T-shirt,Apparel,In-store,Not Returned,Royal Mail,London,High
+105699,SKU_1469,38,23-10-2023 00:00,90.41,16365,Belgium,0.41,Bank Transfer,17.7,Desk Lamp,Electronics,In-store,Not Returned,UPS,Paris,High
+105704,SKU_1858,15,01-08-2022 10:00,41.52,81720,Norway,0.3,Bank Transfer,16.39,Wall Clock,Stationery,Online,Not Returned,FedEx,London,Medium
+105720,SKU_1697,31,08-10-2023 21:00,75.6,74464,Spain,0.41,paypall,23.52,Wall Clock,Stationery,In-store,Not Returned,UPS,Berlin,High
+105730,SKU_1485,20,15-11-2020 01:00,45,48339,Australia,0.07,Bank Transfer,22.37,Desk Lamp,Accessories,In-store,Not Returned,UPS,Paris,Medium
+105750,SKU_1520,4,08-09-2020 00:00,8.12,44013,Italy,0.24,paypall,29.05,Headphones,Apparel,In-store,Not Returned,DHL,Paris,Medium
+105817,SKU_1402,35,22-02-2024 00:00,20.29,24452,France,0.36,paypall,8.07,Notebook,Stationery,Online,Not Returned,UPS,London,Medium
+105829,SKU_1161,8,28-05-2021 17:00,75.2,96464,France,0.42,Bank Transfer,7.04,Headphones,Apparel,In-store,Not Returned,UPS,Rome,Medium
+105833,SKU_1143,6,18-07-2022 02:00,72.61,52980,Norway,0.37,Bank Transfer,8.13,Wireless Mouse,Stationery,In-store,Not Returned,UPS,Paris,Medium
+105901,SKU_1219,36,29-04-2020 14:00,21.2,12002,Belgium,0.18,Bank Transfer,27.43,Notebook,Apparel,Online,Returned,FedEx,Amsterdam,Low
+105914,SKU_1038,35,27-08-2021 15:00,40.68,85392,United Kingdom,0.46,Credit Card,15.94,Wireless Mouse,Stationery,Online,Not Returned,UPS,London,Low
+106028,SKU_1475,39,11-11-2022 20:00,84.3,76503,Sweden,0.36,Bank Transfer,7.48,Desk Lamp,Furniture,In-store,Not Returned,Royal Mail,Paris,High
+106037,SKU_1093,-24,12-07-2024 21:00,-76.25,,Netherlands,1.911126841,paypall,,T-shirt,Apparel,Online,Not Returned,Royal Mail,,High
+106088,SKU_1475,38,08-05-2023 10:00,89.24,88926,Norway,0.33,Credit Card,15.04,Headphones,Apparel,In-store,Not Returned,UPS,Rome,Medium
+106140,SKU_1636,34,02-09-2025 15:00,3.04,43984,Netherlands,0.4,paypall,23.23,Notebook,Apparel,In-store,Not Returned,FedEx,London,Low
+106149,SKU_1611,37,22-08-2025 09:00,46.53,70600,United Kingdom,0.33,Bank Transfer,28.14,Headphones,Electronics,Online,Not Returned,FedEx,London,Low
+106154,SKU_1836,11,31-03-2020 10:00,80.1,89001,Norway,0.3,Credit Card,16.71,Backpack,Apparel,Online,Not Returned,DHL,London,High
+106163,SKU_1614,47,22-09-2021 03:00,7.14,93413,Belgium,0.38,Credit Card,26.12,White Mug,Furniture,Online,Not Returned,DHL,London,High
+106195,SKU_1616,30,11-05-2024 00:00,9.83,93032,Australia,0.05,paypall,18.76,Wall Clock,Electronics,In-store,Returned,UPS,London,High
+106220,SKU_1444,1,28-09-2022 20:00,47.79,25531,Germany,0.38,Credit Card,29.32,Wireless Mouse,Furniture,In-store,Not Returned,FedEx,Paris,High
+106242,SKU_1382,24,13-06-2023 16:00,32.7,10449,United States,0.38,Bank Transfer,20.14,White Mug,Accessories,Online,Not Returned,DHL,Amsterdam,Medium
+106258,SKU_1344,39,28-02-2024 07:00,80.21,46836,Australia,0.31,Bank Transfer,18.23,Wireless Mouse,Apparel,In-store,Not Returned,DHL,London,High
+106277,SKU_1962,4,21-08-2021 19:00,89.31,26082,Belgium,0.3,Credit Card,10.12,Desk Lamp,Stationery,In-store,Not Returned,DHL,London,Medium
+106286,SKU_1413,47,20-07-2025 14:00,77.9,13004,Italy,0.1,Bank Transfer,7.31,White Mug,Furniture,In-store,Not Returned,DHL,Amsterdam,Low
+106309,SKU_1752,13,09-07-2023 04:00,8.78,56365,United States,0.23,Credit Card,26.05,USB Cable,Electronics,Online,Not Returned,DHL,Rome,High
+106387,SKU_1296,37,22-11-2023 13:00,53.17,75542,Portugal,0.22,Bank Transfer,21.43,Office Chair,Apparel,Online,Not Returned,FedEx,Amsterdam,Low
+106395,SKU_1402,9,03-06-2024 07:00,3.55,79312,Australia,0.09,Credit Card,23.24,Wireless Mouse,Electronics,Online,Not Returned,FedEx,Berlin,High
+106401,SKU_1383,46,16-07-2025 20:00,93.46,68777,Spain,0.4,paypall,26.52,White Mug,Furniture,In-store,Not Returned,UPS,Rome,Low
+106402,SKU_1721,26,07-03-2022 07:00,37.32,,Italy,0.04,Bank Transfer,7.62,Wall Clock,Electronics,In-store,Not Returned,Royal Mail,Berlin,Low
+106457,SKU_1455,20,10-01-2022 18:00,51.45,44070,United Kingdom,0.11,paypall,12.05,T-shirt,Accessories,In-store,Not Returned,UPS,Paris,High
+106464,SKU_1059,10,10-12-2020 09:00,51.67,29395,Germany,0.01,paypall,18.49,Headphones,Furniture,Online,Not Returned,UPS,Berlin,Medium
+106475,SKU_1674,4,25-05-2021 01:00,28.38,38510,Italy,0.37,Credit Card,19.93,Wireless Mouse,Furniture,Online,Not Returned,DHL,London,Low
+106476,SKU_1356,31,17-02-2024 08:00,83.24,,Norway,0.32,Bank Transfer,28.88,Wireless Mouse,Electronics,In-store,Not Returned,UPS,,High
+106480,SKU_1749,5,20-01-2025 08:00,46.35,35295,United States,0.19,paypall,9.24,Desk Lamp,Furniture,In-store,Not Returned,FedEx,Amsterdam,Medium
+106486,SKU_1847,40,17-08-2024 22:00,44.27,31374,Italy,0.44,Credit Card,14.94,Wall Clock,Accessories,Online,Not Returned,FedEx,Paris,High
+106493,SKU_1736,-40,03-09-2025 11:00,-51.34,,Netherlands,0.23,Bank Transfer,,Desk Lamp,Accessories,In-store,Not Returned,FedEx,,Medium
+106499,SKU_1731,8,25-04-2024 15:00,56.07,36417,Australia,0.06,paypall,21.53,Wireless Mouse,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,Low
+106504,SKU_1134,23,29-04-2024 01:00,14.39,32662,Italy,0.32,Credit Card,19.79,Blue Pen,Electronics,Online,Not Returned,FedEx,Berlin,Medium
+106530,SKU_1833,44,30-05-2020 03:00,50.38,27840,Portugal,0.49,Credit Card,15.88,T-shirt,Apparel,Online,Returned,Royal Mail,Paris,Medium
+106531,SKU_1733,32,01-12-2023 17:00,11.29,17474,Norway,0.44,paypall,24.25,Wall Clock,Electronics,In-store,Not Returned,FedEx,Rome,Low
+106553,SKU_1467,26,16-11-2021 06:00,19.22,88065,Italy,0.16,Credit Card,15.36,Backpack,Accessories,In-store,Not Returned,UPS,Rome,Low
+106563,SKU_1259,48,14-04-2022 05:00,15.86,70280,United States,0.29,paypall,8.68,Blue Pen,Furniture,In-store,Not Returned,UPS,Berlin,Medium
+106570,SKU_1881,15,11-04-2020 15:00,13.14,21947,Italy,0.22,Bank Transfer,18.64,White Mug,Electronics,In-store,Returned,UPS,Berlin,Low
+106586,SKU_1239,28,20-08-2023 14:00,74.24,93540,France,0.46,Credit Card,17.4,Notebook,Furniture,In-store,Not Returned,UPS,London,Medium
+106589,SKU_1132,5,27-03-2022 01:00,86.84,57688,Netherlands,0.29,Credit Card,10.45,USB Cable,Stationery,Online,Not Returned,UPS,Amsterdam,Low
+106609,SKU_1278,29,13-09-2023 19:00,34.12,41845,Portugal,0.13,Credit Card,10.35,USB Cable,Apparel,In-store,Not Returned,Royal Mail,Amsterdam,High
+106611,SKU_1071,29,20-12-2021 15:00,66.29,98001,Italy,0.38,Bank Transfer,29.91,Blue Pen,Stationery,Online,Not Returned,FedEx,London,High
+106654,SKU_1087,39,02-05-2022 20:00,54,17981,Germany,0.2,Bank Transfer,6.35,White Mug,Accessories,In-store,Not Returned,FedEx,Amsterdam,Medium
+106680,SKU_1146,5,26-11-2024 08:00,67.05,91215,France,0.16,Bank Transfer,13.51,Desk Lamp,Electronics,In-store,Not Returned,DHL,Berlin,Low
+106714,SKU_1976,43,07-04-2023 02:00,80.48,85471,Germany,0.1,Credit Card,5.71,Headphones,Accessories,Online,Not Returned,FedEx,Paris,Low
+106732,SKU_1357,8,18-07-2022 16:00,69.51,80634,Australia,0.24,Credit Card,12.05,Headphones,Stationery,In-store,Not Returned,UPS,Rome,Low
+106732,SKU_1289,11,29-07-2023 09:00,45.73,89621,Netherlands,0.26,Bank Transfer,27.67,USB Cable,Apparel,In-store,Not Returned,DHL,Berlin,Low
+106764,SKU_1473,33,06-10-2021 18:00,85.41,36727,United Kingdom,0.19,Credit Card,6.01,Office Chair,Accessories,In-store,Not Returned,UPS,London,Medium
+106774,SKU_1013,21,10-10-2022 13:00,6.63,30134,Norway,0.08,paypall,15.16,White Mug,Apparel,Online,Not Returned,FedEx,Rome,High
+106798,SKU_1202,27,08-10-2022 22:00,24.91,15224,France,0.32,Bank Transfer,29.49,White Mug,Accessories,In-store,Not Returned,Royal Mail,Amsterdam,High
+106798,SKU_1520,41,02-03-2025 14:00,81.04,62771,United Kingdom,0.21,Credit Card,19.18,Office Chair,Accessories,Online,Not Returned,DHL,Paris,Low
+106826,SKU_1495,3,14-05-2025 20:00,3.23,15391,Portugal,0.19,Credit Card,28.39,Wall Clock,Electronics,In-store,Not Returned,Royal Mail,Berlin,Medium
+106834,SKU_1543,27,04-04-2022 22:00,8.23,90799,United States,0.36,Credit Card,18.44,White Mug,Electronics,Online,Not Returned,FedEx,Paris,High
+106878,SKU_1867,29,21-07-2024 17:00,78.13,76126,Spain,0.38,paypall,15.19,Office Chair,Electronics,In-store,Not Returned,UPS,Paris,Medium
+106949,SKU_1678,37,10-02-2020 21:00,12.87,93252,Norway,0.34,Credit Card,16.49,Headphones,Furniture,In-store,Not Returned,FedEx,Berlin,Medium
+106968,SKU_1527,36,17-08-2020 23:00,18.52,79160,Netherlands,0.32,Credit Card,23.59,USB Cable,Apparel,In-store,Not Returned,FedEx,Berlin,High
+107011,SKU_1580,24,16-04-2024 12:00,29.94,23436,Italy,0.24,paypall,5.82,Desk Lamp,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,Medium
+107032,SKU_1663,36,04-07-2021 06:00,31.84,57047,Portugal,0.18,Credit Card,12.43,Office Chair,Stationery,Online,Not Returned,Royal Mail,Amsterdam,High
+107043,SKU_1838,25,06-09-2021 04:00,44.71,31550,France,0.44,Credit Card,20.08,Desk Lamp,Stationery,In-store,Not Returned,Royal Mail,Rome,Low
+107076,SKU_1270,17,26-07-2023 15:00,70.7,97711,Spain,0.5,Bank Transfer,8.7,Wireless Mouse,Accessories,Online,Not Returned,Royal Mail,Berlin,Medium
+107086,SKU_1169,33,08-05-2021 13:00,50.72,79283,Spain,0.19,paypall,15.61,Wireless Mouse,Apparel,In-store,Not Returned,Royal Mail,Berlin,High
+107099,SKU_1179,30,06-05-2020 20:00,41.72,27948,Belgium,0.11,Bank Transfer,8.34,Office Chair,Apparel,In-store,Not Returned,Royal Mail,London,High
+107101,SKU_1855,18,19-08-2022 23:00,79.61,10983,United States,0.18,Bank Transfer,14.85,Headphones,Stationery,In-store,Not Returned,Royal Mail,Amsterdam,High
+107131,SKU_1239,35,12-02-2023 18:00,87.34,72396,Netherlands,0.24,Bank Transfer,26.63,Wall Clock,Apparel,Online,Not Returned,Royal Mail,London,Low
+107160,SKU_1280,41,15-07-2024 09:00,58.27,15414,Portugal,0.41,Credit Card,23.68,Blue Pen,Apparel,In-store,Not Returned,Royal Mail,Amsterdam,High
+107166,SKU_1225,35,30-12-2024 05:00,6,57908,Italy,0.48,paypall,15.64,Office Chair,Stationery,Online,Not Returned,DHL,London,Low
+107176,SKU_1281,1,09-12-2021 19:00,17.45,59417,United States,0.41,paypall,23.79,Notebook,Electronics,In-store,Not Returned,UPS,Amsterdam,Low
+107223,SKU_1372,7,05-08-2024 08:00,63.99,65596,Norway,0.46,Credit Card,17.27,Headphones,Electronics,Online,Not Returned,FedEx,Berlin,Low
+107233,SKU_1724,17,16-04-2021 13:00,1.6,72644,Belgium,0.42,Bank Transfer,25.45,Desk Lamp,Apparel,In-store,Not Returned,UPS,Amsterdam,Low
+107235,SKU_1779,41,12-11-2020 07:00,99.57,51184,Sweden,0.34,Credit Card,24.1,Backpack,Stationery,Online,Not Returned,UPS,London,Medium
+107249,SKU_1857,35,17-02-2025 20:00,84.49,55435,United Kingdom,0.44,paypall,25.44,T-shirt,Furniture,In-store,Not Returned,DHL,London,Low
+107253,SKU_1585,38,26-11-2021 00:00,9.26,20715,Italy,0.35,Bank Transfer,21.37,USB Cable,Stationery,In-store,Not Returned,FedEx,Paris,Medium
+107265,SKU_1402,8,19-02-2021 18:00,44.19,55894,Sweden,0.26,Bank Transfer,14.39,T-shirt,Electronics,Online,Not Returned,Royal Mail,Amsterdam,High
+107279,SKU_1464,7,27-05-2025 21:00,17.89,12189,Spain,0.15,Bank Transfer,13.12,Backpack,Apparel,In-store,Not Returned,Royal Mail,Amsterdam,Low
+107282,SKU_1038,5,15-03-2024 04:00,29.19,36280,Germany,0.35,Credit Card,8.06,Office Chair,Accessories,In-store,Returned,FedEx,Paris,High
+107293,SKU_1054,42,21-05-2024 09:00,70.34,49137,France,0.38,Credit Card,22.05,Blue Pen,Furniture,In-store,Not Returned,FedEx,Berlin,Low
+107304,SKU_1988,26,12-06-2023 17:00,56.33,12983,United States,0.08,Credit Card,12.67,T-shirt,Furniture,In-store,Not Returned,FedEx,Paris,High
+107312,SKU_1619,16,09-10-2022 23:00,84.31,73473,Portugal,0.04,Credit Card,23.29,Notebook,Accessories,Online,Not Returned,Royal Mail,London,Medium
+107317,SKU_1370,37,27-03-2025 10:00,74.02,87681,Norway,0.36,Credit Card,18.17,Office Chair,Accessories,Online,Not Returned,DHL,Rome,Low
+107322,SKU_1857,22,06-09-2023 20:00,74.03,90819,France,0.25,paypall,9.84,White Mug,Electronics,In-store,Not Returned,FedEx,Rome,Medium
+107344,SKU_1877,-8,31-05-2023 04:00,-11.7,,Belgium,1.921948247,paypall,,Desk Lamp,Accessories,In-store,Not Returned,DHL,,Low
+107386,SKU_1572,37,06-10-2023 02:00,8.06,,Italy,0.44,Credit Card,19.55,T-shirt,Stationery,In-store,Not Returned,FedEx,,High
+107399,SKU_1950,27,03-07-2021 17:00,64.76,47493,Norway,0.39,paypall,24.03,USB Cable,Accessories,In-store,Not Returned,DHL,London,High
+107415,SKU_1855,15,26-07-2020 12:00,70.79,,United Kingdom,0.05,paypall,20.65,White Mug,Accessories,Online,Not Returned,DHL,,Low
+107420,SKU_1885,25,30-10-2024 20:00,48.17,35985,United Kingdom,0.2,paypall,9.47,Blue Pen,Furniture,Online,Not Returned,FedEx,Paris,Medium
+107425,SKU_1882,39,28-01-2022 21:00,54.55,43966,Spain,0.4,paypall,23.82,Headphones,Electronics,Online,Not Returned,Royal Mail,Berlin,Medium
+107430,SKU_1454,35,29-10-2023 01:00,23.83,88361,France,0.14,paypall,20.12,T-shirt,Stationery,Online,Not Returned,FedEx,Rome,Low
+107461,SKU_1757,5,18-06-2020 09:00,99.65,64696,United States,0.18,Credit Card,29.36,Desk Lamp,Accessories,Online,Not Returned,FedEx,London,High
+107461,SKU_1245,7,24-05-2024 03:00,31.21,62488,Spain,0.46,paypall,13.42,T-shirt,Furniture,In-store,Not Returned,DHL,London,Low
+107466,SKU_1776,20,11-10-2022 08:00,92.32,83763,United States,0.31,Bank Transfer,28.35,T-shirt,Furniture,Online,Not Returned,FedEx,Rome,Medium
+107482,SKU_1191,30,12-11-2022 15:00,77.77,17211,France,0.4,Credit Card,16.48,Desk Lamp,Electronics,In-store,Not Returned,FedEx,Amsterdam,High
+107485,SKU_1371,36,28-08-2020 13:00,55.63,94686,Spain,0.01,paypall,25.54,Wall Clock,Electronics,Online,Not Returned,UPS,Berlin,Medium
+107509,SKU_1546,7,31-01-2023 04:00,32.32,43372,Netherlands,0.09,paypall,14.25,Blue Pen,Furniture,Online,Not Returned,Royal Mail,Berlin,Medium
+107531,SKU_1294,1,21-05-2020 17:00,62.81,,Belgium,0.37,paypall,25.43,Blue Pen,Furniture,In-store,Not Returned,UPS,Paris,Medium
+107543,SKU_1569,43,16-10-2022 12:00,26.79,81898,Portugal,0.08,paypall,29.98,Desk Lamp,Electronics,In-store,Not Returned,UPS,London,Medium
+107553,SKU_1149,5,13-09-2024 16:00,77.78,90429,United States,0.26,Credit Card,11.55,Blue Pen,Apparel,Online,Not Returned,DHL,Amsterdam,High
+107564,SKU_1907,31,02-04-2024 04:00,33.38,61650,Belgium,0.31,paypall,16.37,USB Cable,Stationery,Online,Not Returned,Royal Mail,Paris,Medium
+107636,SKU_1535,7,31-08-2024 15:00,90.76,,Italy,0.03,paypall,19.56,USB Cable,Furniture,In-store,Not Returned,Royal Mail,Paris,High
+107644,SKU_1114,-24,23-10-2024 19:00,-10.49,,United Kingdom,0.29,Credit Card,,Wall Clock,Apparel,Online,Not Returned,FedEx,,High
+107645,SKU_1850,27,29-10-2024 04:00,55.26,59288,United Kingdom,0.1,paypall,9.04,USB Cable,Accessories,In-store,Not Returned,FedEx,Berlin,Medium
+107657,SKU_1732,12,19-03-2020 21:00,47.55,30216,Norway,0.05,paypall,26.78,Desk Lamp,Electronics,In-store,Not Returned,Royal Mail,Berlin,Low
+107661,SKU_1860,11,28-04-2024 11:00,39.38,,United States,0.09,paypall,11.65,Desk Lamp,Stationery,Online,Not Returned,Royal Mail,Paris,High
+107691,SKU_1235,11,19-03-2023 14:00,34.18,,Portugal,0.03,Bank Transfer,8.46,Blue Pen,Stationery,Online,Not Returned,DHL,,Medium
+107692,SKU_1421,27,08-06-2025 06:00,72.37,47905,United States,0.39,Credit Card,26.88,Desk Lamp,Accessories,In-store,Not Returned,UPS,Berlin,Low
+107711,SKU_1621,46,11-05-2022 02:00,74.75,92690,Portugal,0.49,Credit Card,9.07,Blue Pen,Electronics,Online,Not Returned,DHL,London,High
+107736,SKU_1525,32,24-04-2024 06:00,33.86,,Netherlands,0.18,Bank Transfer,12.82,Headphones,Electronics,Online,Not Returned,Royal Mail,Amsterdam,High
+107747,SKU_1275,12,10-07-2025 23:00,62.74,92408,Portugal,0.12,paypall,23.99,Headphones,Apparel,Online,Not Returned,Royal Mail,Amsterdam,Medium
+107749,SKU_1418,20,20-08-2022 21:00,80.68,26068,Portugal,0.44,Credit Card,25.93,Wall Clock,Accessories,In-store,Not Returned,FedEx,London,High
+107771,SKU_1297,16,20-06-2023 08:00,15.47,48002,France,0,paypall,8.01,Office Chair,Electronics,Online,Not Returned,Royal Mail,Amsterdam,Low
+107784,SKU_1524,4,02-03-2023 12:00,23.72,65994,Sweden,0.34,Bank Transfer,10.79,White Mug,Electronics,In-store,Not Returned,Royal Mail,Rome,Medium
+107799,SKU_1489,25,10-05-2023 00:00,63.07,34045,France,0.22,Bank Transfer,12.78,White Mug,Stationery,Online,Not Returned,FedEx,Paris,High
+107826,SKU_1408,2,09-07-2023 07:00,19.09,95539,United Kingdom,0.33,paypall,23.37,Office Chair,Apparel,In-store,Not Returned,DHL,Paris,Medium
+107838,SKU_1859,10,20-10-2022 07:00,50.64,18447,Portugal,0.34,Bank Transfer,14.73,Wireless Mouse,Furniture,In-store,Not Returned,UPS,Paris,Medium
+107839,SKU_1208,28,26-11-2024 21:00,26.72,56365,France,0.02,Bank Transfer,28.39,Blue Pen,Accessories,In-store,Not Returned,DHL,London,Low
+107859,SKU_1348,25,11-04-2024 11:00,6.37,99512,Germany,0.01,Credit Card,27.43,Headphones,Apparel,In-store,Not Returned,FedEx,Paris,Low
+107882,SKU_1541,44,27-04-2023 04:00,99.08,80855,Australia,0.15,Credit Card,28.24,Headphones,Apparel,Online,Not Returned,Royal Mail,Paris,Medium
+107887,SKU_1780,44,17-08-2021 19:00,38.92,27572,Australia,0.04,paypall,25.61,Backpack,Stationery,In-store,Not Returned,UPS,Amsterdam,Low
+107898,SKU_1358,43,15-04-2024 06:00,53.22,26939,Australia,0.42,Bank Transfer,21.69,Blue Pen,Apparel,Online,Returned,Royal Mail,Rome,Medium
+107904,SKU_1815,17,02-10-2021 18:00,38.11,17148,Italy,0.25,Bank Transfer,12.07,Wall Clock,Apparel,Online,Not Returned,UPS,London,Medium
+107906,SKU_1684,43,20-03-2020 02:00,24.93,54502,Italy,0.3,Credit Card,8.74,Headphones,Electronics,In-store,Not Returned,DHL,Berlin,High
+107928,SKU_1661,27,02-06-2021 06:00,61.52,69333,Norway,0.33,Bank Transfer,12.4,Desk Lamp,Electronics,Online,Not Returned,UPS,Berlin,Low
+107933,SKU_1701,4,14-03-2022 04:00,77.2,33111,Germany,0.22,paypall,27.66,Wireless Mouse,Stationery,In-store,Not Returned,FedEx,Amsterdam,High
+107943,SKU_1100,8,27-10-2023 05:00,13.06,78995,Belgium,0.39,paypall,29.81,Office Chair,Apparel,In-store,Not Returned,Royal Mail,Rome,Medium
+107967,SKU_1229,2,30-04-2020 12:00,9.91,38778,Sweden,0.48,paypall,6.17,Wall Clock,Accessories,Online,Not Returned,Royal Mail,Amsterdam,Low
+107988,SKU_1497,21,22-02-2024 17:00,75.19,32180,Spain,0.12,Bank Transfer,28.85,Desk Lamp,Stationery,In-store,Not Returned,DHL,Amsterdam,Low
+107997,SKU_1724,6,20-12-2024 12:00,37.08,61541,Belgium,0.46,paypall,8.79,Headphones,Electronics,In-store,Not Returned,UPS,London,High
+108000,SKU_1871,41,21-01-2024 23:00,63.09,98180,Sweden,0.49,paypall,6.85,Wireless Mouse,Electronics,Online,Not Returned,FedEx,Paris,High
+108014,SKU_1922,22,13-06-2024 20:00,92.98,22228,United Kingdom,0.49,Credit Card,6.97,Wall Clock,Accessories,Online,Not Returned,DHL,Rome,Medium
+108024,SKU_1410,2,13-08-2020 05:00,33.97,64408,France,0.21,paypall,26.42,Desk Lamp,Stationery,Online,Not Returned,UPS,London,High
+108036,SKU_1250,-11,22-06-2020 16:00,-93,,United States,1.855512822,paypall,,Notebook,Apparel,In-store,Not Returned,UPS,,Medium
+108058,SKU_1746,29,26-12-2024 19:00,72.65,30177,Italy,0.39,Bank Transfer,25.88,Notebook,Apparel,Online,Returned,FedEx,Rome,High
+108061,SKU_1382,26,22-03-2025 23:00,7.38,,Spain,0.32,Bank Transfer,12.64,Office Chair,Accessories,In-store,Not Returned,DHL,Amsterdam,Medium
+108070,SKU_1991,-46,19-06-2025 18:00,-13.97,,Norway,1.294462318,paypall,,White Mug,Accessories,In-store,Not Returned,UPS,,Medium
+108072,SKU_1177,33,02-12-2024 22:00,81.19,12005,France,0.36,paypall,12.4,Office Chair,Apparel,Online,Returned,FedEx,Berlin,High
+108078,SKU_1658,16,11-11-2021 23:00,32.12,87618,Sweden,0.45,Bank Transfer,18.34,Blue Pen,Electronics,Online,Not Returned,DHL,Berlin,Low
+108095,SKU_1647,39,22-04-2025 10:00,91.25,45761,Italy,0.25,paypall,23.21,USB Cable,Electronics,In-store,Not Returned,DHL,Berlin,Medium
+108109,SKU_1864,-23,05-07-2022 14:00,-16.12,,Sweden,1.483430435,paypall,,Blue Pen,Apparel,In-store,Not Returned,FedEx,,Medium
+108117,SKU_1407,3,30-03-2023 18:00,8.5,77507,Netherlands,0.33,Bank Transfer,25.13,White Mug,Stationery,Online,Not Returned,FedEx,London,Low
+108155,SKU_1011,8,13-01-2020 20:00,57.33,27902,Sweden,0.43,paypall,11.85,Headphones,Accessories,Online,Not Returned,FedEx,Berlin,Medium
+108157,SKU_1484,40,04-05-2024 16:00,98.37,73159,Sweden,0.08,Credit Card,10.36,Notebook,Stationery,In-store,Not Returned,Royal Mail,London,High
+108164,SKU_1073,28,19-05-2023 01:00,29.07,53144,United States,0.48,paypall,14.99,Notebook,Electronics,In-store,Returned,FedEx,Paris,Low
+108177,SKU_1025,-21,06-06-2022 09:00,-28.13,,United States,0.1,Credit Card,,Blue Pen,Stationery,In-store,Not Returned,UPS,,Medium
+108187,SKU_1754,49,11-07-2024 01:00,39.52,50182,Norway,0.11,paypall,24.06,White Mug,Accessories,In-store,Not Returned,UPS,Berlin,Low
+108195,SKU_1008,34,11-09-2022 23:00,57.53,29250,Spain,0.15,Bank Transfer,24.03,White Mug,Apparel,In-store,Not Returned,DHL,London,Low
+108255,SKU_1355,10,20-10-2023 02:00,47.08,83152,Belgium,0.43,Credit Card,29.51,Office Chair,Furniture,In-store,Not Returned,Royal Mail,Amsterdam,High
+108273,SKU_1106,21,10-04-2025 21:00,86.08,26612,France,0.49,paypall,7.91,USB Cable,Accessories,Online,Not Returned,DHL,Rome,Medium
+108308,SKU_1243,49,23-01-2020 06:00,74.27,39931,Netherlands,0.49,paypall,16.63,Wall Clock,Apparel,Online,Not Returned,FedEx,Amsterdam,Low
+108314,SKU_1031,31,15-03-2021 14:00,40.59,64364,Spain,0.3,paypall,15.84,Wireless Mouse,Furniture,In-store,Not Returned,Royal Mail,London,Low
+108328,SKU_1383,10,17-08-2021 07:00,91.08,17661,Portugal,0.15,paypall,23.35,Wireless Mouse,Apparel,In-store,Not Returned,DHL,Berlin,Low
+108338,SKU_1716,24,12-10-2023 03:00,11.64,93517,France,0.41,paypall,10,Wall Clock,Furniture,Online,Not Returned,Royal Mail,Paris,Medium
+108367,SKU_1327,30,13-03-2022 12:00,50.77,75999,Sweden,0.33,Credit Card,7.8,Notebook,Furniture,In-store,Not Returned,Royal Mail,Berlin,Medium
+108382,SKU_1032,47,07-03-2022 11:00,18.05,73706,Belgium,0.19,Credit Card,28.58,Desk Lamp,Apparel,Online,Not Returned,FedEx,Rome,High
+108429,SKU_1882,30,22-02-2025 08:00,28.41,34468,United States,0.21,Bank Transfer,22.16,Desk Lamp,Furniture,Online,Not Returned,UPS,Amsterdam,Low
+108434,SKU_1436,49,16-09-2023 22:00,37.31,62904,Australia,0.45,Credit Card,9.58,Wall Clock,Stationery,In-store,Not Returned,Royal Mail,London,Medium
+108461,SKU_1019,35,29-07-2025 22:00,31.81,50108,Portugal,0.47,paypall,29.05,Wall Clock,Electronics,In-store,Not Returned,FedEx,Rome,Medium
+108512,SKU_1947,14,21-02-2020 03:00,59.54,39149,Sweden,0.29,paypall,24.79,Blue Pen,Stationery,In-store,Not Returned,UPS,Amsterdam,Low
+108532,SKU_1461,45,29-04-2025 11:00,92.56,88809,United States,0.44,Credit Card,20.32,Office Chair,Electronics,In-store,Not Returned,FedEx,London,High
+108539,SKU_1318,36,06-01-2022 05:00,62.16,73542,Norway,0.43,paypall,19.32,Office Chair,Furniture,Online,Not Returned,FedEx,Berlin,Medium
+108577,SKU_1836,8,02-06-2023 10:00,43.44,84243,Italy,0.27,Bank Transfer,11.06,White Mug,Apparel,Online,Not Returned,Royal Mail,Amsterdam,High
+108583,SKU_1401,35,13-07-2023 16:00,99.23,21458,Spain,0.31,Credit Card,19.86,Blue Pen,Apparel,Online,Not Returned,Royal Mail,Amsterdam,Low
+108625,SKU_1642,49,09-07-2021 20:00,3.04,21247,France,0.2,Credit Card,5.84,Backpack,Electronics,Online,Not Returned,FedEx,Berlin,Medium
+108689,SKU_1727,45,20-06-2023 19:00,71.53,45640,Portugal,0.4,Bank Transfer,8.84,Backpack,Apparel,Online,Returned,DHL,Amsterdam,Low
+108724,SKU_1584,47,15-04-2022 11:00,90.55,37580,Australia,0.2,Bank Transfer,9.87,Wireless Mouse,Apparel,In-store,Not Returned,Royal Mail,London,High
+108769,SKU_1940,37,19-09-2023 03:00,65.32,,Netherlands,0.25,paypall,27.86,USB Cable,Furniture,In-store,Not Returned,UPS,Paris,High
+108798,SKU_1227,46,29-09-2021 11:00,36.82,12537,Sweden,0.41,paypall,25.54,Headphones,Furniture,In-store,Returned,DHL,Berlin,Medium
+108882,SKU_1805,41,30-08-2024 04:00,76.34,45256,Italy,0.13,paypall,11.24,Wireless Mouse,Furniture,In-store,Not Returned,FedEx,London,High
+108888,SKU_1824,35,03-11-2021 21:00,72.41,86464,Portugal,0.35,Bank Transfer,7.2,T-shirt,Furniture,In-store,Not Returned,DHL,Paris,Medium
+108903,SKU_1762,4,09-05-2024 20:00,35.6,44453,Belgium,0.02,Credit Card,20.8,Backpack,Electronics,In-store,Not Returned,DHL,Paris,High
+108947,SKU_1784,25,04-08-2023 17:00,7.68,86873,France,0.38,paypall,17.34,USB Cable,Furniture,In-store,Not Returned,UPS,Rome,Medium
+108969,SKU_1355,47,27-10-2024 05:00,1.69,72311,United Kingdom,0.1,Credit Card,29.57,Wireless Mouse,Apparel,Online,Not Returned,Royal Mail,Berlin,High
+108981,SKU_1028,31,01-02-2022 06:00,78.42,24417,United States,0.03,Credit Card,9.87,Notebook,Accessories,In-store,Not Returned,UPS,London,High
+109012,SKU_1710,36,01-07-2022 18:00,80.9,43387,Belgium,0.36,Credit Card,25.62,Notebook,Accessories,Online,Returned,UPS,Paris,Low
+109013,SKU_1214,6,20-10-2022 03:00,55.89,94078,Portugal,0.36,paypall,7.04,Backpack,Electronics,Online,Not Returned,FedEx,London,Medium
+109070,SKU_1599,3,05-01-2024 17:00,55.85,19441,Germany,0.21,paypall,19.78,Wireless Mouse,Apparel,Online,Returned,UPS,Rome,High
+109074,SKU_1233,25,21-04-2024 03:00,73.21,62942,United States,0.19,Credit Card,23.92,T-shirt,Furniture,Online,Not Returned,DHL,London,High
+109078,SKU_1759,28,02-04-2020 10:00,86.71,81777,United States,0.06,paypall,15.12,USB Cable,Apparel,In-store,Not Returned,Royal Mail,London,Medium
+109096,SKU_1759,-12,13-01-2023 17:00,57.05,,Spain,0.32,paypall,,Office Chair,Apparel,Online,Not Returned,DHL,,Medium
+109145,SKU_1067,16,23-05-2022 02:00,80.06,88300,Portugal,0.26,Bank Transfer,17.03,Office Chair,Stationery,In-store,Not Returned,UPS,Amsterdam,Medium
+109179,SKU_1847,3,19-06-2022 01:00,92.56,47212,Spain,0.16,paypall,20.07,Notebook,Electronics,Online,Not Returned,FedEx,Amsterdam,High
+109201,SKU_1453,42,15-05-2023 10:00,98.26,12316,United States,0.17,Bank Transfer,23.17,USB Cable,Apparel,Online,Returned,Royal Mail,Amsterdam,High
+109218,SKU_1300,32,02-07-2022 06:00,25.45,66103,Spain,0.43,Credit Card,15.12,Headphones,Electronics,In-store,Not Returned,UPS,London,Medium
+109251,SKU_1851,39,07-09-2024 17:00,95.45,92591,Spain,0.14,Bank Transfer,12.86,Headphones,Furniture,Online,Not Returned,UPS,Paris,Low
+109275,SKU_1918,23,07-06-2023 02:00,28.98,49063,Netherlands,0.32,paypall,14.3,Wireless Mouse,Furniture,In-store,Not Returned,UPS,Amsterdam,High
+109290,SKU_1686,4,22-03-2022 11:00,42.08,90119,France,0.36,Credit Card,9.17,USB Cable,Apparel,Online,Not Returned,DHL,Amsterdam,Low
+109297,SKU_1421,16,22-08-2022 14:00,53.04,49660,United Kingdom,0.01,paypall,25.93,White Mug,Furniture,In-store,Returned,FedEx,Rome,High
+109304,SKU_1656,28,19-05-2021 21:00,95.02,50044,Spain,0.02,Bank Transfer,9.89,Wall Clock,Stationery,Online,Not Returned,DHL,Berlin,Medium
+109304,SKU_1862,14,10-09-2021 07:00,11.11,47724,Norway,0.11,Credit Card,19.58,Headphones,Furniture,In-store,Returned,DHL,London,Medium
+109319,SKU_1611,12,26-07-2023 23:00,23.18,51858,Italy,0.46,paypall,9.74,Notebook,Furniture,In-store,Returned,Royal Mail,Rome,High
+109337,SKU_1678,38,05-02-2020 19:00,42.07,75747,Norway,0.29,Credit Card,21.44,Headphones,Electronics,Online,Not Returned,DHL,London,Low
+109387,SKU_1252,12,04-12-2021 16:00,6.94,29880,United Kingdom,0.36,Credit Card,29.6,Backpack,Stationery,Online,Not Returned,UPS,London,High
+109399,SKU_1764,24,25-06-2021 21:00,12.4,75859,Sweden,0.23,Bank Transfer,14.35,USB Cable,Accessories,In-store,Not Returned,FedEx,London,High
+109402,SKU_1536,21,09-03-2023 19:00,25.81,10914,Spain,0.23,Bank Transfer,13.17,Wireless Mouse,Accessories,In-store,Not Returned,FedEx,Amsterdam,Low
+109404,SKU_1388,16,16-12-2021 20:00,5.49,46726,Belgium,0.42,paypall,21.2,Notebook,Apparel,Online,Not Returned,UPS,Amsterdam,Low
+109422,SKU_1898,15,18-07-2021 12:00,22.7,31410,Spain,0.48,Bank Transfer,17.39,Desk Lamp,Electronics,In-store,Not Returned,UPS,London,High
+109431,SKU_1782,12,05-06-2024 06:00,63.23,49381,Germany,0.12,Credit Card,22.29,Backpack,Furniture,In-store,Not Returned,FedEx,Berlin,High
+109435,SKU_1531,18,24-01-2020 19:00,87.23,38061,Australia,0.05,paypall,13.59,Blue Pen,Furniture,Online,Not Returned,DHL,London,Medium
+109443,SKU_1001,36,12-10-2024 22:00,92.01,96971,Netherlands,0.4,Bank Transfer,10.66,White Mug,Stationery,Online,Not Returned,DHL,London,Low
+109453,SKU_1578,49,21-07-2024 01:00,36.92,75953,United Kingdom,0.39,paypall,25.35,Headphones,Apparel,Online,Not Returned,DHL,Rome,Low
+109470,SKU_1950,23,27-10-2021 04:00,19.74,66796,Portugal,0.37,paypall,11.65,Backpack,Apparel,Online,Not Returned,DHL,Rome,High
+109472,SKU_1885,26,05-02-2021 22:00,34.7,85721,Spain,0.3,Bank Transfer,22.16,Office Chair,Apparel,Online,Not Returned,FedEx,Rome,Low
+109491,SKU_1234,2,10-05-2021 12:00,9.97,93183,United Kingdom,0.45,Bank Transfer,9.77,Wall Clock,Furniture,In-store,Not Returned,DHL,Paris,High
+109495,SKU_1768,2,12-06-2023 21:00,47.13,56316,United Kingdom,0.39,Bank Transfer,20.8,Office Chair,Electronics,In-store,Not Returned,Royal Mail,Amsterdam,Medium
+109503,SKU_1635,1,09-05-2020 22:00,23.47,25171,Sweden,0.09,Bank Transfer,26.73,Wireless Mouse,Accessories,In-store,Not Returned,FedEx,Rome,High
+109525,SKU_1115,26,19-10-2024 00:00,62.38,61087,France,0.19,paypall,23.65,Wall Clock,Stationery,Online,Not Returned,DHL,London,High
+109527,SKU_1288,34,21-04-2025 08:00,71.15,44594,United States,0,Bank Transfer,7.76,Notebook,Furniture,In-store,Not Returned,FedEx,London,High
+109529,SKU_1214,47,19-10-2022 12:00,76.37,62285,France,0.36,Credit Card,18.7,Notebook,Electronics,Online,Not Returned,DHL,Paris,High
+109540,SKU_1631,2,26-01-2020 07:00,93.13,90923,United States,0.17,Credit Card,14.53,Headphones,Furniture,In-store,Not Returned,UPS,Amsterdam,High
+109554,SKU_1086,21,27-05-2024 16:00,68.19,53334,United Kingdom,0.35,Bank Transfer,9.13,Notebook,Electronics,In-store,Not Returned,FedEx,London,High
+109583,SKU_1243,10,10-02-2021 19:00,36.51,21255,United Kingdom,0.31,paypall,19.81,USB Cable,Apparel,Online,Not Returned,Royal Mail,Berlin,Medium
+109586,SKU_1210,18,27-06-2022 01:00,72.99,90591,Belgium,0.36,Bank Transfer,19.38,Wireless Mouse,Stationery,Online,Not Returned,UPS,Rome,Low
+109637,SKU_1559,18,04-12-2020 21:00,19.09,83209,Portugal,0.28,paypall,17.8,Notebook,Furniture,Online,Not Returned,Royal Mail,Rome,High
+109646,SKU_1537,48,12-07-2024 02:00,52.03,94690,United Kingdom,0.19,Credit Card,22.52,Wireless Mouse,Apparel,Online,Not Returned,UPS,London,Low
+109695,SKU_1317,46,14-11-2021 11:00,84.21,11389,Spain,0.13,Bank Transfer,25.69,Blue Pen,Accessories,In-store,Not Returned,Royal Mail,Paris,Medium
+109703,SKU_1520,22,22-03-2024 05:00,47.04,66926,Belgium,0.26,paypall,15.87,White Mug,Accessories,In-store,Not Returned,UPS,Paris,High
+109705,SKU_1213,32,04-04-2023 04:00,73.96,85524,Italy,0.12,Credit Card,18.04,White Mug,Accessories,Online,Returned,Royal Mail,Paris,Low
+109726,SKU_1789,37,24-10-2020 18:00,68.26,72494,Germany,0.38,Credit Card,18.69,Notebook,Accessories,Online,Not Returned,Royal Mail,London,Low
+109756,SKU_1211,30,27-10-2022 11:00,28.68,32100,Italy,0.01,Credit Card,17.47,Blue Pen,Apparel,Online,Not Returned,Royal Mail,London,Medium
+109759,SKU_1075,38,06-11-2021 02:00,81.75,33712,United Kingdom,0.11,Credit Card,20.82,Blue Pen,Apparel,In-store,Not Returned,UPS,London,Low
+109764,SKU_1795,15,20-09-2023 08:00,66.07,81160,Portugal,0.33,Credit Card,7.64,Wireless Mouse,Electronics,Online,Not Returned,UPS,Amsterdam,Low
+109765,SKU_1489,42,13-02-2022 20:00,4.59,,Sweden,0.37,paypall,28.26,T-shirt,Apparel,Online,Not Returned,FedEx,,Low
+109778,SKU_1735,35,07-07-2024 21:00,3.41,38891,Australia,0.21,Bank Transfer,20.27,T-shirt,Accessories,In-store,Not Returned,DHL,Rome,Medium
+109779,SKU_1851,31,24-07-2025 03:00,22.17,43892,Australia,0.24,Bank Transfer,18.52,White Mug,Apparel,Online,Not Returned,UPS,Rome,Medium
+109780,SKU_1887,42,18-06-2022 19:00,68.98,48868,Belgium,0.09,Credit Card,10.69,Headphones,Apparel,In-store,Not Returned,UPS,London,High
+109795,SKU_1583,1,29-05-2021 12:00,30.65,11257,Portugal,0.44,Credit Card,13.26,Headphones,Electronics,Online,Not Returned,Royal Mail,Amsterdam,High
+109795,SKU_1466,44,02-08-2023 16:00,75.37,77098,Italy,0.31,Credit Card,10.52,White Mug,Accessories,Online,Not Returned,FedEx,Amsterdam,Low
+109802,SKU_1826,34,29-09-2024 12:00,68.89,51013,Netherlands,0.32,Credit Card,11.18,Wall Clock,Accessories,In-store,Not Returned,UPS,London,High
+109821,SKU_1664,20,15-03-2024 01:00,70.66,15978,France,0.35,paypall,22.19,Blue Pen,Electronics,Online,Not Returned,FedEx,Paris,Medium
+109864,SKU_1825,19,29-09-2022 10:00,2.31,17398,Portugal,0.18,Credit Card,6.97,USB Cable,Stationery,Online,Returned,UPS,Berlin,Low
+109879,SKU_1989,19,08-04-2022 20:00,79.03,67476,United States,0.11,paypall,9.93,Headphones,Stationery,Online,Not Returned,DHL,Rome,Low
+109880,SKU_1775,-8,25-05-2025 22:00,-56.6,,Germany,1.487992349,paypall,,Backpack,Electronics,Online,Not Returned,UPS,,Medium
+109885,SKU_1539,24,09-06-2020 01:00,36.05,98518,United States,0.31,Credit Card,24.45,Notebook,Stationery,In-store,Not Returned,DHL,Paris,High
+109907,SKU_1782,32,28-04-2022 01:00,26.92,26654,Australia,0.39,Credit Card,9.88,Desk Lamp,Furniture,Online,Not Returned,FedEx,Paris,Medium
+109921,SKU_1386,20,07-05-2021 08:00,40.49,83197,Spain,0.09,Bank Transfer,27.88,T-shirt,Furniture,In-store,Not Returned,UPS,Amsterdam,Low
+109927,SKU_1970,33,04-11-2020 22:00,9.02,90294,Norway,0.09,Credit Card,7.81,White Mug,Furniture,In-store,Not Returned,FedEx,Paris,Medium
+109958,SKU_1417,3,26-08-2022 21:00,1.85,25302,Portugal,0.19,Bank Transfer,12.46,Wireless Mouse,Stationery,In-store,Not Returned,UPS,Amsterdam,High
+109966,SKU_1163,4,14-02-2022 10:00,74.07,32380,Belgium,0.07,Credit Card,14.31,Notebook,Apparel,In-store,Not Returned,Royal Mail,Rome,Medium
+109990,SKU_1239,31,08-06-2024 08:00,99.95,94499,Germany,0.17,Credit Card,13.04,Notebook,Accessories,Online,Not Returned,FedEx,Amsterdam,High
+110002,SKU_1632,15,13-02-2022 22:00,25.01,56472,Belgium,0.34,Credit Card,27.9,USB Cable,Apparel,Online,Not Returned,FedEx,Berlin,Low
+110015,SKU_1945,45,22-12-2024 07:00,95.12,19528,France,0.46,paypall,28.48,Desk Lamp,Stationery,Online,Not Returned,FedEx,Amsterdam,High
+110019,SKU_1251,46,01-01-2023 21:00,16,28155,Sweden,0.37,paypall,5.47,White Mug,Stationery,Online,Returned,FedEx,London,High
+110031,SKU_1795,48,17-05-2025 19:00,28.31,11655,Australia,0.38,Credit Card,25.57,T-shirt,Accessories,In-store,Not Returned,UPS,Amsterdam,Medium
+110037,SKU_1916,44,23-07-2025 21:00,17.94,65289,Australia,0.16,Credit Card,14.48,Backpack,Apparel,In-store,Not Returned,FedEx,Rome,Medium
+110067,SKU_1786,7,21-07-2025 20:00,80.43,90232,Norway,0.01,Credit Card,5.17,Desk Lamp,Furniture,In-store,Returned,FedEx,Rome,Low
+110068,SKU_1106,30,16-10-2020 01:00,97.56,96666,United States,0,Bank Transfer,27.83,Wireless Mouse,Accessories,In-store,Not Returned,Royal Mail,London,Medium
+110086,SKU_1843,44,15-02-2023 16:00,30.12,24512,United Kingdom,0.14,Bank Transfer,18.56,Office Chair,Furniture,In-store,Not Returned,FedEx,Rome,High
+110091,SKU_1783,16,20-02-2025 10:00,73.74,87853,France,0.29,Credit Card,26.09,Blue Pen,Electronics,Online,Not Returned,UPS,London,Low
+110101,SKU_1818,31,13-11-2022 23:00,60.76,70968,Spain,0.06,Credit Card,23.03,Office Chair,Furniture,In-store,Not Returned,FedEx,Amsterdam,Low
+110111,SKU_1551,12,16-12-2024 09:00,17.25,58673,Australia,0.24,paypall,11.53,Wireless Mouse,Accessories,Online,Not Returned,Royal Mail,Rome,Medium
+110165,SKU_1185,-40,13-05-2023 22:00,35.11,,Spain,0.5,Bank Transfer,,Notebook,Furniture,In-store,Not Returned,FedEx,,High
+110200,SKU_1851,15,13-11-2024 01:00,74.64,46133,Spain,0.44,paypall,25.77,White Mug,Stationery,In-store,Not Returned,DHL,London,Low
+110204,SKU_1985,44,30-10-2021 22:00,94.03,,Norway,0.48,Credit Card,8.65,Headphones,Stationery,In-store,Not Returned,FedEx,,High
+110207,SKU_1809,40,01-07-2020 18:00,15.5,81804,United Kingdom,0.21,paypall,13.6,Desk Lamp,Stationery,In-store,Not Returned,UPS,Berlin,Medium
+110207,SKU_1297,37,25-06-2021 05:00,37.8,91965,Germany,0.12,Credit Card,13.32,Office Chair,Accessories,Online,Not Returned,DHL,Rome,Low
+110207,SKU_1793,28,17-06-2025 22:00,32.78,41171,Italy,0.31,paypall,18.35,USB Cable,Stationery,In-store,Not Returned,Royal Mail,Rome,Medium
+110234,SKU_1653,17,24-09-2024 02:00,26.85,88148,Belgium,0.08,paypall,22.63,Notebook,Accessories,In-store,Not Returned,UPS,Rome,Medium
+110236,SKU_1786,5,19-12-2021 03:00,42.91,99082,United States,0.04,Credit Card,24.29,Wireless Mouse,Furniture,Online,Not Returned,FedEx,Paris,Low
+110248,SKU_1038,36,23-05-2024 23:00,68.87,28050,Netherlands,0.3,paypall,10.27,Office Chair,Apparel,In-store,Returned,DHL,Amsterdam,High
+110270,SKU_1289,20,19-02-2023 13:00,95.31,92002,Belgium,0.5,Credit Card,24.82,T-shirt,Furniture,Online,Not Returned,DHL,Paris,Medium
+110272,SKU_1525,46,25-02-2023 07:00,73.53,79703,Germany,0.23,Bank Transfer,12.19,Notebook,Accessories,Online,Not Returned,UPS,London,Medium
+110300,SKU_1612,18,30-07-2023 02:00,58.65,22867,Germany,0.41,paypall,15.7,Backpack,Stationery,In-store,Not Returned,UPS,Rome,High
+110360,SKU_1179,30,17-09-2021 10:00,13.15,47822,Italy,0.5,Bank Transfer,23.16,White Mug,Electronics,In-store,Not Returned,UPS,London,Low
+110370,SKU_1715,44,20-07-2024 07:00,64.01,69279,Portugal,0.12,Bank Transfer,19.7,Wall Clock,Apparel,In-store,Not Returned,UPS,Paris,Medium
+110372,SKU_1068,48,29-09-2022 22:00,81.67,72388,Italy,0.18,Bank Transfer,17.28,Blue Pen,Apparel,Online,Not Returned,UPS,Berlin,Medium
+110447,SKU_1106,42,07-02-2025 15:00,18.44,20586,Australia,0.44,Bank Transfer,8.88,T-shirt,Electronics,Online,Not Returned,Royal Mail,London,Medium
+110485,SKU_1335,12,01-08-2023 15:00,9.89,73060,Netherlands,0.01,Bank Transfer,15.24,White Mug,Furniture,In-store,Not Returned,UPS,London,Medium
+110514,SKU_1074,29,16-04-2021 11:00,97.17,11429,Belgium,0.17,paypall,26.98,Headphones,Electronics,In-store,Not Returned,Royal Mail,Berlin,High
+110518,SKU_1643,13,15-12-2023 01:00,7.28,66967,Portugal,0.46,Bank Transfer,8.74,White Mug,Electronics,Online,Not Returned,Royal Mail,Rome,High
+110547,SKU_1065,4,16-10-2021 06:00,72.03,44897,United States,0.35,Credit Card,25.92,White Mug,Accessories,Online,Not Returned,FedEx,Rome,High
+110564,SKU_1629,21,02-09-2021 03:00,55.62,,Italy,0.25,Credit Card,26.83,Desk Lamp,Electronics,In-store,Not Returned,DHL,London,Low
+110567,SKU_1242,10,08-09-2021 15:00,26.58,25059,Australia,0.23,Bank Transfer,20.22,USB Cable,Electronics,In-store,Not Returned,UPS,Rome,Medium
+110589,SKU_1424,15,06-10-2020 00:00,37.93,99423,Spain,0.17,paypall,12.3,Desk Lamp,Furniture,Online,Not Returned,UPS,Amsterdam,High
+110623,SKU_1971,24,03-10-2024 22:00,83.56,39942,Norway,0.35,paypall,16.04,Backpack,Furniture,In-store,Not Returned,DHL,London,Low
+110633,SKU_1037,12,11-04-2023 13:00,81.24,99212,Spain,0.16,paypall,6.9,Wireless Mouse,Furniture,In-store,Not Returned,UPS,London,High
+110638,SKU_1504,36,13-08-2021 09:00,12.98,16508,United States,0.5,paypall,17.09,Blue Pen,Stationery,In-store,Not Returned,Royal Mail,Paris,Low
+110651,SKU_1590,26,15-06-2020 23:00,30.66,15802,Italy,0.3,paypall,27.92,Wireless Mouse,Electronics,In-store,Returned,Royal Mail,Amsterdam,Low
+110662,SKU_1724,39,17-01-2022 11:00,94.67,56483,Australia,0.23,Credit Card,7.6,Headphones,Stationery,In-store,Not Returned,UPS,Amsterdam,High
+110687,SKU_1345,32,21-09-2023 09:00,65.28,85723,Belgium,0.09,Bank Transfer,22.99,Headphones,Apparel,In-store,Not Returned,DHL,Rome,Medium
+110699,SKU_1040,41,26-04-2020 18:00,72.89,56019,Australia,0.09,Credit Card,23.55,Wall Clock,Apparel,Online,Not Returned,UPS,Rome,Medium
+110712,SKU_1274,47,18-01-2022 04:00,9.82,99389,Portugal,0.02,Bank Transfer,13.36,Wireless Mouse,Apparel,In-store,Not Returned,FedEx,Amsterdam,Low
+110728,SKU_1101,15,09-08-2022 15:00,90.51,36215,France,0.02,Credit Card,6.92,Desk Lamp,Apparel,In-store,Not Returned,UPS,Amsterdam,Low
+110737,SKU_1084,28,13-02-2021 21:00,22.11,65344,Germany,0.39,Bank Transfer,7.05,Wireless Mouse,Stationery,Online,Not Returned,FedEx,Rome,Medium
+110749,SKU_1022,-7,05-05-2020 01:00,54.51,,France,0.47,Bank Transfer,,Wall Clock,Stationery,Online,Not Returned,Royal Mail,,Medium
+110771,SKU_1361,40,15-03-2024 10:00,50.41,59695,Germany,0.43,Bank Transfer,6.17,Notebook,Apparel,Online,Not Returned,FedEx,Paris,Medium
+110785,SKU_1534,8,26-11-2020 22:00,35.12,27668,Sweden,0.49,Bank Transfer,11.94,Wall Clock,Electronics,In-store,Not Returned,FedEx,London,Medium
+110794,SKU_1074,21,18-04-2021 11:00,46.52,84526,United States,0.06,paypall,13.76,Headphones,Accessories,In-store,Not Returned,UPS,Berlin,High
+110856,SKU_1973,20,02-11-2023 16:00,58.7,64847,Australia,0.28,Credit Card,17.81,White Mug,Electronics,In-store,Not Returned,DHL,Berlin,Medium
+110910,SKU_1355,1,23-09-2022 03:00,50.96,19646,Norway,0.45,paypall,10.3,Notebook,Stationery,In-store,Returned,Royal Mail,Paris,Low
+110934,SKU_1694,13,14-06-2022 17:00,67.91,,Spain,0.28,Credit Card,25.85,Wireless Mouse,Accessories,In-store,Not Returned,UPS,Paris,High
+110944,SKU_1930,7,09-05-2025 22:00,89.67,26295,Belgium,0.21,paypall,7.61,Desk Lamp,Accessories,In-store,Not Returned,UPS,Rome,Medium
+110960,SKU_1164,4,24-05-2022 09:00,42.93,42368,Portugal,0.03,Credit Card,5.66,USB Cable,Apparel,Online,Not Returned,DHL,Berlin,Low
+111002,SKU_1585,2,13-04-2022 23:00,98.51,57355,Portugal,0.48,paypall,23.39,Wireless Mouse,Apparel,Online,Returned,UPS,Amsterdam,Medium
+111009,SKU_1560,40,29-05-2021 21:00,28.08,81023,Portugal,0.01,Credit Card,12.51,Blue Pen,Accessories,Online,Not Returned,FedEx,Berlin,Medium
+111017,SKU_1543,48,28-03-2021 21:00,28.21,26757,Sweden,0.33,Bank Transfer,8.03,Wireless Mouse,Stationery,Online,Not Returned,FedEx,Paris,Medium
+111023,SKU_1958,22,05-02-2020 13:00,47.37,,Australia,0.21,Bank Transfer,26.19,Desk Lamp,Apparel,In-store,Not Returned,Royal Mail,,Low
+111046,SKU_1707,23,10-03-2020 01:00,95.65,64254,Portugal,0.39,paypall,16.4,Blue Pen,Furniture,In-store,Not Returned,UPS,Amsterdam,Medium
+111093,SKU_1973,4,28-08-2022 13:00,48.46,34839,Italy,0.11,Bank Transfer,25.38,USB Cable,Accessories,Online,Not Returned,DHL,Amsterdam,High
+111094,SKU_1381,46,02-09-2020 17:00,76.35,80139,Portugal,0,Credit Card,7.82,Wireless Mouse,Accessories,Online,Not Returned,DHL,Berlin,Medium
+111116,SKU_1605,5,23-01-2023 11:00,57.61,89355,United Kingdom,0.03,Credit Card,29.79,Wireless Mouse,Accessories,Online,Not Returned,FedEx,Amsterdam,Low
+111160,SKU_1593,17,16-10-2022 10:00,76.5,49984,Italy,0.08,Credit Card,19.21,Wall Clock,Stationery,Online,Not Returned,DHL,Amsterdam,Medium
+111164,SKU_1320,16,24-06-2025 16:00,82.48,84905,Norway,0.1,Credit Card,17.89,Backpack,Furniture,Online,Not Returned,UPS,London,Low
+111171,SKU_1241,9,08-08-2022 09:00,29.02,49140,Norway,0.02,paypall,9.73,Wireless Mouse,Accessories,In-store,Not Returned,FedEx,London,Medium
+111179,SKU_1895,31,24-05-2024 15:00,86.4,76839,United States,0.06,paypall,17.43,Wireless Mouse,Apparel,In-store,Not Returned,Royal Mail,Berlin,Medium
+111204,SKU_1532,-36,04-08-2024 15:00,-56.7,,Netherlands,1.205139636,Credit Card,,Backpack,Furniture,Online,Not Returned,UPS,,Medium
+111227,SKU_1665,24,22-07-2023 05:00,58.56,61547,Germany,0.46,Bank Transfer,6.67,White Mug,Stationery,In-store,Not Returned,Royal Mail,Rome,High
+111231,SKU_1193,15,17-05-2023 17:00,45.47,11326,France,0.22,Bank Transfer,16.39,Wall Clock,Apparel,Online,Not Returned,UPS,Berlin,Low
+111242,SKU_1302,42,04-06-2025 02:00,43.86,44497,Sweden,0.14,paypall,15.52,Backpack,Electronics,Online,Returned,FedEx,Berlin,Low
+111282,SKU_1998,20,18-07-2023 10:00,2.73,70145,Netherlands,0.3,paypall,29.5,T-shirt,Stationery,Online,Not Returned,FedEx,London,Low
+111290,SKU_1415,14,21-03-2023 18:00,4.7,82489,Spain,0.22,Credit Card,22.41,Office Chair,Apparel,In-store,Not Returned,DHL,Berlin,Medium
+111303,SKU_1274,17,22-03-2020 08:00,87.55,68592,United Kingdom,0.11,Credit Card,12.74,Backpack,Apparel,In-store,Not Returned,DHL,Rome,Medium
+111320,SKU_1930,12,22-01-2023 11:00,37.47,81113,United Kingdom,0.43,Credit Card,7.4,White Mug,Stationery,Online,Not Returned,Royal Mail,Berlin,Medium
+111344,SKU_1096,20,12-03-2020 20:00,99.96,34335,France,0.36,Credit Card,17.99,Blue Pen,Electronics,In-store,Not Returned,FedEx,Paris,Medium
+111350,SKU_1573,36,01-11-2020 09:00,7.74,92829,Italy,0.43,Bank Transfer,19.74,Blue Pen,Apparel,Online,Not Returned,Royal Mail,Amsterdam,High
+111355,SKU_1159,7,20-08-2025 06:00,94.22,50364,France,0.01,Credit Card,11.7,Blue Pen,Accessories,Online,Not Returned,UPS,Berlin,Low
+111357,SKU_1886,23,29-01-2023 21:00,58.75,52127,France,0.41,paypall,16,Blue Pen,Furniture,In-store,Not Returned,DHL,London,Low
+111366,SKU_1435,32,04-06-2024 08:00,32.54,39351,Australia,0.23,Credit Card,15.6,USB Cable,Furniture,Online,Not Returned,Royal Mail,Amsterdam,Low
+111367,SKU_1899,43,21-07-2024 19:00,17.71,53089,Norway,0.34,Credit Card,6.58,Wall Clock,Furniture,In-store,Not Returned,DHL,Berlin,High
+111390,SKU_1171,46,30-06-2020 20:00,9.03,47056,France,0.39,Credit Card,8.52,Backpack,Apparel,In-store,Not Returned,Royal Mail,Berlin,Low
+111399,SKU_1402,25,18-12-2022 20:00,37.83,42904,Portugal,0.45,Credit Card,20.65,Notebook,Accessories,In-store,Not Returned,DHL,Paris,High
+111465,SKU_1545,33,13-06-2023 08:00,99.27,64312,Italy,0.23,paypall,28.42,Backpack,Electronics,Online,Not Returned,DHL,London,High
+111516,SKU_1105,27,30-11-2020 08:00,38.65,48642,Netherlands,0.38,paypall,18.44,Blue Pen,Furniture,In-store,Not Returned,FedEx,Amsterdam,Medium
+111549,SKU_1345,24,22-12-2020 16:00,43.37,76031,Germany,0.12,paypall,15.29,Notebook,Furniture,Online,Not Returned,FedEx,London,Low
+111551,SKU_1050,28,09-04-2025 04:00,57.33,42066,Norway,0.46,Credit Card,11.4,Backpack,Stationery,Online,Not Returned,DHL,London,Medium
+111593,SKU_1908,24,28-02-2025 01:00,56.71,25974,Belgium,0.19,paypall,26.83,Blue Pen,Stationery,In-store,Not Returned,FedEx,Rome,High
+111598,SKU_1385,48,05-07-2024 21:00,64.65,50243,Germany,0.41,paypall,22.14,Desk Lamp,Apparel,Online,Not Returned,Royal Mail,Amsterdam,Low
+111618,SKU_1491,5,03-11-2020 10:00,61.84,92531,Belgium,0.28,Credit Card,20.69,USB Cable,Electronics,Online,Not Returned,Royal Mail,Paris,Medium
+111624,SKU_1457,47,22-04-2025 03:00,88,47299,Spain,0.29,paypall,24.34,Headphones,Accessories,Online,Not Returned,DHL,Paris,High
+111675,SKU_1900,34,01-01-2023 15:00,83.39,79342,Italy,0.02,paypall,17.06,USB Cable,Furniture,In-store,Not Returned,FedEx,London,Low
+111683,SKU_1672,25,04-10-2023 15:00,84.47,60787,Norway,0.13,Credit Card,24.46,USB Cable,Furniture,In-store,Not Returned,DHL,Rome,Medium
+111690,SKU_1961,31,24-04-2025 02:00,89.49,54576,United Kingdom,0.47,Bank Transfer,23.49,T-shirt,Accessories,In-store,Not Returned,DHL,Rome,Medium
+111721,SKU_1695,2,21-04-2023 12:00,36.32,43530,Germany,0.1,paypall,18.52,Blue Pen,Furniture,Online,Not Returned,Royal Mail,Berlin,High
+111745,SKU_1631,21,27-03-2020 02:00,62.94,21211,Netherlands,0.02,Credit Card,8.58,Wall Clock,Accessories,In-store,Not Returned,DHL,London,High
+111755,SKU_1150,36,14-01-2022 13:00,77.09,82099,Australia,0.18,Credit Card,12.67,Blue Pen,Accessories,Online,Not Returned,UPS,Rome,Medium
+111780,SKU_1305,28,22-01-2023 19:00,24.03,42006,Spain,0.23,Bank Transfer,28.69,Office Chair,Accessories,In-store,Not Returned,Royal Mail,London,High
+111801,SKU_1874,19,29-11-2023 18:00,76.56,97741,Portugal,0.48,Bank Transfer,11.2,Wireless Mouse,Accessories,In-store,Not Returned,FedEx,London,High
+111809,SKU_1565,17,06-06-2023 09:00,96.8,22825,Belgium,0.49,Bank Transfer,8.05,USB Cable,Apparel,In-store,Not Returned,UPS,Amsterdam,High
+111817,SKU_1551,10,01-06-2023 07:00,5.15,58201,France,0.37,Credit Card,5.88,Office Chair,Accessories,In-store,Not Returned,DHL,Rome,Low
+111829,SKU_1015,12,17-08-2023 11:00,39.49,14725,Belgium,0.2,Bank Transfer,18.13,Wireless Mouse,Furniture,Online,Returned,Royal Mail,Paris,Medium
+111865,SKU_1659,41,01-11-2024 02:00,81.82,34679,United Kingdom,0.29,Credit Card,12.72,Notebook,Electronics,In-store,Not Returned,DHL,Amsterdam,High
+111952,SKU_1939,30,09-02-2022 08:00,38.86,75615,Belgium,0.19,paypall,12.1,Wireless Mouse,Electronics,In-store,Not Returned,Royal Mail,Rome,Low
+111955,SKU_1892,41,05-04-2023 05:00,10.2,11018,Italy,0.15,Credit Card,23.33,Headphones,Accessories,In-store,Returned,Royal Mail,London,Low
+111957,SKU_1046,2,17-06-2022 21:00,73.92,11211,Norway,0.3,paypall,8.63,White Mug,Accessories,Online,Not Returned,Royal Mail,Rome,Medium
+111962,SKU_1609,32,11-12-2020 04:00,45.18,67277,Italy,0.28,Credit Card,6.19,White Mug,Accessories,In-store,Not Returned,DHL,Amsterdam,Medium
+111981,SKU_1988,49,29-01-2025 14:00,49.05,74734,Italy,0.29,paypall,18.47,Blue Pen,Stationery,In-store,Not Returned,FedEx,Rome,High
+111984,SKU_1545,49,17-10-2020 09:00,93.57,97147,Italy,0.31,Bank Transfer,14.41,Backpack,Stationery,Online,Not Returned,DHL,London,High
+111990,SKU_1528,18,27-05-2024 08:00,85.07,33360,Italy,0.24,paypall,10.53,Backpack,Furniture,Online,Not Returned,DHL,Rome,Low
+112015,SKU_1656,-36,25-06-2025 06:00,-95.84,,Germany,0.23,paypall,,T-shirt,Accessories,Online,Not Returned,Royal Mail,,High
+112026,SKU_1686,10,24-08-2021 04:00,1.99,65516,United Kingdom,0.45,Credit Card,15.04,Blue Pen,Accessories,Online,Returned,FedEx,Berlin,High
+112097,SKU_1768,9,05-11-2024 12:00,96.92,42412,United States,0.29,Bank Transfer,10.08,USB Cable,Apparel,In-store,Not Returned,UPS,Paris,Low
+112100,SKU_1915,13,15-09-2020 13:00,3.17,72130,Belgium,0.06,Credit Card,16.04,Notebook,Furniture,In-store,Not Returned,DHL,Berlin,Medium
+112115,SKU_1639,23,11-04-2020 20:00,41.62,80757,Belgium,0.19,Credit Card,22.52,Backpack,Stationery,In-store,Not Returned,FedEx,London,High
+112120,SKU_1973,34,15-05-2021 15:00,62.91,14472,Australia,0.23,Bank Transfer,29.16,USB Cable,Apparel,In-store,Not Returned,UPS,London,Low
+112150,SKU_1410,13,02-08-2021 02:00,44.39,87343,France,0.17,Credit Card,23.71,Wall Clock,Furniture,Online,Not Returned,Royal Mail,Rome,Medium
+112155,SKU_1826,33,19-07-2023 00:00,93.16,89927,Belgium,0.44,paypall,19.76,Blue Pen,Accessories,In-store,Not Returned,FedEx,Paris,High
+112175,SKU_1209,-28,05-03-2020 00:00,-6.22,,Portugal,1.345090928,Credit Card,,White Mug,Accessories,Online,Not Returned,FedEx,,Low
+112199,SKU_1106,45,31-08-2024 04:00,33.28,40015,Spain,0.33,Credit Card,29.71,Backpack,Furniture,In-store,Returned,DHL,Rome,High
+112202,SKU_1282,44,24-04-2023 06:00,65.52,47465,Portugal,0.08,paypall,22.47,T-shirt,Accessories,In-store,Not Returned,UPS,Paris,Low
+112204,SKU_1124,10,12-10-2021 16:00,30.86,25771,Belgium,0.31,Bank Transfer,16.36,Backpack,Apparel,Online,Not Returned,DHL,Amsterdam,High
+112213,SKU_1363,21,15-05-2021 03:00,21.95,52348,Netherlands,0.18,Bank Transfer,27.07,Blue Pen,Accessories,Online,Not Returned,UPS,Amsterdam,High
+112236,SKU_1249,48,15-03-2024 15:00,11.51,12493,United States,0.13,paypall,20.67,Headphones,Apparel,Online,Not Returned,DHL,London,Medium
+112268,SKU_1755,24,19-09-2023 07:00,97.66,45503,Italy,0.05,paypall,22.95,White Mug,Furniture,In-store,Not Returned,UPS,Rome,Low
+112289,SKU_1106,15,18-04-2020 14:00,7.81,61820,Italy,0.42,Credit Card,16.76,Office Chair,Electronics,In-store,Not Returned,Royal Mail,Berlin,High
+112306,SKU_1150,3,02-10-2020 17:00,72.92,17695,Germany,0.19,Bank Transfer,24.73,Notebook,Accessories,In-store,Not Returned,DHL,Amsterdam,Medium
+112323,SKU_1498,36,23-04-2020 04:00,93.41,33286,France,0.21,Credit Card,22.91,Wall Clock,Electronics,Online,Not Returned,UPS,Berlin,Medium
+112336,SKU_1198,49,10-04-2021 03:00,11.02,82824,Portugal,0.21,Credit Card,23.28,Office Chair,Furniture,Online,Not Returned,FedEx,Amsterdam,Medium
+112343,SKU_1277,4,18-12-2024 19:00,66.62,21298,Portugal,0.45,Credit Card,8.96,Office Chair,Accessories,Online,Not Returned,Royal Mail,Rome,High
+112360,SKU_1543,9,07-08-2020 20:00,26.88,49755,Australia,0.49,Credit Card,8.45,Blue Pen,Furniture,In-store,Not Returned,UPS,Paris,Low
